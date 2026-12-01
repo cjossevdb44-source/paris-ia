@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-01T21:26:29+00:00",
+ "mise_a_jour": "2026-12-01T21:42:50+00:00",
  "poids_marche": 0.8,
  "matchs": [
   {
@@ -11,42 +11,42 @@
    "heure": "20:00",
    "domicile": "Leyton Orient",
    "exterieur": "Peterboro",
-   "p1": 0.448,
-   "pN": 0.245,
-   "p2": 0.307,
-   "plus15": 0.807,
-   "plus25": 0.593,
-   "plus35": 0.372,
-   "les2marquent": 0.613,
+   "p1": 0.461,
+   "pN": 0.249,
+   "p2": 0.289,
+   "plus15": 0.812,
+   "plus25": 0.587,
+   "plus35": 0.364,
+   "les2marquent": 0.609,
    "scores": [
     {
      "score": "1-1",
-     "p": 0.109
+     "p": 0.114
     },
     {
      "score": "2-1",
-     "p": 0.091
+     "p": 0.093
     },
     {
      "score": "1-0",
-     "p": 0.083
+     "p": 0.077
     },
     {
      "score": "1-2",
-     "p": 0.073
+     "p": 0.071
+    },
+    {
+     "score": "2-0",
+     "p": 0.069
     },
     {
      "score": "2-2",
-     "p": 0.072
-    },
-    {
-     "score": "0-1",
-     "p": 0.067
+     "p": 0.064
     }
    ],
    "buts_attendus": [
-    1.68,
-    1.36
+    1.72,
+    1.32
    ],
    "source": "marché + modèle",
    "marche_1n2": [
@@ -55,125 +55,9 @@
     0.297
    ],
    "modele_1n2": [
-    0.427,
-    0.225,
-    0.348
-   ]
-  },
-  {
-   "id": "E2-20261201-Mansfield-Stockport",
-   "championnat": "E2",
-   "championnat_nom": "Angleterre League One",
-   "pays": "Angleterre",
-   "date": "2026-12-01",
-   "heure": "20:45",
-   "domicile": "Mansfield",
-   "exterieur": "Stockport",
-   "p1": 0.275,
-   "pN": 0.24,
-   "p2": 0.485,
-   "plus15": 0.792,
-   "plus25": 0.571,
-   "plus35": 0.349,
-   "les2marquent": 0.587,
-   "scores": [
-    {
-     "score": "1-1",
-     "p": 0.109
-    },
-    {
-     "score": "1-2",
-     "p": 0.095
-    },
-    {
-     "score": "0-1",
-     "p": 0.093
-    },
-    {
-     "score": "0-2",
-     "p": 0.073
-    },
-    {
-     "score": "1-0",
-     "p": 0.068
-    },
-    {
-     "score": "2-1",
-     "p": 0.067
-    }
-   ],
-   "buts_attendus": [
-    1.24,
-    1.71
-   ],
-   "source": "marché + modèle",
-   "marche_1n2": [
-    0.23,
-    0.238,
-    0.532
-   ],
-   "modele_1n2": [
-    0.458,
-    0.245,
-    0.297
-   ]
-  },
-  {
-   "id": "E2-20261201-Huddersfield-Stevenage",
-   "championnat": "E2",
-   "championnat_nom": "Angleterre League One",
-   "pays": "Angleterre",
-   "date": "2026-12-01",
-   "heure": "20:45",
-   "domicile": "Huddersfield",
-   "exterieur": "Stevenage",
-   "p1": 0.595,
-   "pN": 0.237,
-   "p2": 0.168,
-   "plus15": 0.706,
-   "plus25": 0.457,
-   "plus35": 0.244,
-   "les2marquent": 0.446,
-   "scores": [
-    {
-     "score": "1-0",
-     "p": 0.146
-    },
-    {
-     "score": "2-0",
-     "p": 0.117
-    },
-    {
-     "score": "1-1",
-     "p": 0.109
-    },
-    {
-     "score": "2-1",
-     "p": 0.096
-    },
-    {
-     "score": "0-0",
-     "p": 0.08
-    },
-    {
-     "score": "3-0",
-     "p": 0.069
-    }
-   ],
-   "buts_attendus": [
-    1.7,
-    0.79
-   ],
-   "source": "marché + modèle",
-   "marche_1n2": [
-    0.625,
-    0.233,
-    0.142
-   ],
-   "modele_1n2": [
-    0.475,
-    0.253,
-    0.272
+    0.494,
+    0.247,
+    0.26
    ]
   },
   {
@@ -185,50 +69,54 @@
    "heure": "20:45",
    "domicile": "Oxford",
    "exterieur": "Sheffield Weds",
-   "p1": 0.444,
-   "pN": 0.262,
-   "p2": 0.295,
-   "plus15": 0.799,
-   "plus25": 0.579,
-   "plus35": 0.358,
-   "les2marquent": 0.607,
+   "p1": 0.464,
+   "pN": 0.256,
+   "p2": 0.28,
+   "plus15": 0.805,
+   "plus25": 0.575,
+   "plus35": 0.352,
+   "les2marquent": 0.601,
    "scores": [
     {
      "score": "1-1",
-     "p": 0.117
+     "p": 0.118
     },
     {
      "score": "2-1",
-     "p": 0.092
+     "p": 0.094
     },
     {
      "score": "1-0",
-     "p": 0.085
+     "p": 0.08
     },
     {
-     "score": "2-2",
-     "p": 0.075
-    },
-    {
-     "score": "1-2",
+     "score": "2-0",
      "p": 0.071
     },
     {
-     "score": "0-1",
-     "p": 0.067
+     "score": "1-2",
+     "p": 0.07
+    },
+    {
+     "score": "2-2",
+     "p": 0.064
     }
    ],
    "buts_attendus": [
-    1.64,
-    1.32
+    1.7,
+    1.28
    ],
-   "source": "marché seul",
+   "source": "marché + modèle",
    "marche_1n2": [
     0.444,
     0.262,
     0.295
    ],
-   "modele_1n2": null
+   "modele_1n2": [
+    0.546,
+    0.235,
+    0.22
+   ]
   },
   {
    "id": "E2-20261201-Notts_County-AFC_Wimbledon",
@@ -239,50 +127,170 @@
    "heure": "20:45",
    "domicile": "Notts County",
    "exterieur": "AFC Wimbledon",
-   "p1": 0.524,
-   "pN": 0.267,
-   "p2": 0.209,
-   "plus15": 0.707,
-   "plus25": 0.456,
-   "plus35": 0.244,
-   "les2marquent": 0.482,
+   "p1": 0.523,
+   "pN": 0.274,
+   "p2": 0.203,
+   "plus15": 0.691,
+   "plus25": 0.425,
+   "plus35": 0.217,
+   "les2marquent": 0.456,
    "scores": [
     {
      "score": "1-0",
-     "p": 0.133
+     "p": 0.136
     },
     {
      "score": "1-1",
-     "p": 0.123
+     "p": 0.127
     },
     {
      "score": "2-0",
-     "p": 0.097
-    },
-    {
-     "score": "2-1",
-     "p": 0.095
+     "p": 0.106
     },
     {
      "score": "0-0",
-     "p": 0.085
+     "p": 0.099
+    },
+    {
+     "score": "2-1",
+     "p": 0.092
     },
     {
      "score": "0-1",
-     "p": 0.076
+     "p": 0.074
     }
    ],
    "buts_attendus": [
-    1.56,
-    0.9
+    1.52,
+    0.85
    ],
-   "source": "marché seul",
+   "source": "marché + modèle",
    "marche_1n2": [
     0.524,
     0.267,
     0.209
    ],
-   "modele_1n2": null
+   "modele_1n2": [
+    0.517,
+    0.302,
+    0.181
+   ]
+  },
+  {
+   "id": "E2-20261201-Mansfield-Stockport",
+   "championnat": "E2",
+   "championnat_nom": "Angleterre League One",
+   "pays": "Angleterre",
+   "date": "2026-12-01",
+   "heure": "20:45",
+   "domicile": "Mansfield",
+   "exterieur": "Stockport",
+   "p1": 0.258,
+   "pN": 0.245,
+   "p2": 0.497,
+   "plus15": 0.804,
+   "plus25": 0.575,
+   "plus35": 0.352,
+   "les2marquent": 0.591,
+   "scores": [
+    {
+     "score": "1-1",
+     "p": 0.114
+    },
+    {
+     "score": "1-2",
+     "p": 0.096
+    },
+    {
+     "score": "0-1",
+     "p": 0.084
+    },
+    {
+     "score": "0-2",
+     "p": 0.078
+    },
+    {
+     "score": "2-1",
+     "p": 0.066
+    },
+    {
+     "score": "2-2",
+     "p": 0.06
+    }
+   ],
+   "buts_attendus": [
+    1.22,
+    1.77
+   ],
+   "source": "marché + modèle",
+   "marche_1n2": [
+    0.23,
+    0.238,
+    0.532
+   ],
+   "modele_1n2": [
+    0.373,
+    0.271,
+    0.356
+   ]
+  },
+  {
+   "id": "E2-20261201-Huddersfield-Stevenage",
+   "championnat": "E2",
+   "championnat_nom": "Angleterre League One",
+   "pays": "Angleterre",
+   "date": "2026-12-01",
+   "heure": "20:45",
+   "domicile": "Huddersfield",
+   "exterieur": "Stevenage",
+   "p1": 0.592,
+   "pN": 0.244,
+   "p2": 0.164,
+   "plus15": 0.712,
+   "plus25": 0.451,
+   "plus35": 0.238,
+   "les2marquent": 0.445,
+   "scores": [
+    {
+     "score": "1-0",
+     "p": 0.139
+    },
+    {
+     "score": "2-0",
+     "p": 0.122
+    },
+    {
+     "score": "1-1",
+     "p": 0.114
+    },
+    {
+     "score": "2-1",
+     "p": 0.094
+    },
+    {
+     "score": "0-0",
+     "p": 0.087
+    },
+    {
+     "score": "3-0",
+     "p": 0.069
+    }
+   ],
+   "buts_attendus": [
+    1.71,
+    0.77
+   ],
+   "source": "marché + modèle",
+   "marche_1n2": [
+    0.625,
+    0.233,
+    0.142
+   ],
+   "modele_1n2": [
+    0.463,
+    0.287,
+    0.251
+   ]
   },
   {
    "id": "E2-20261201-Cambridge-Leicester",
@@ -293,104 +301,54 @@
    "heure": "20:45",
    "domicile": "Cambridge",
    "exterieur": "Leicester",
-   "p1": 0.259,
-   "pN": 0.256,
-   "p2": 0.485,
-   "plus15": 0.781,
-   "plus25": 0.553,
-   "plus35": 0.333,
-   "les2marquent": 0.577,
+   "p1": 0.275,
+   "pN": 0.255,
+   "p2": 0.469,
+   "plus15": 0.79,
+   "plus25": 0.555,
+   "plus35": 0.331,
+   "les2marquent": 0.582,
    "scores": [
     {
      "score": "1-1",
-     "p": 0.117
-    },
-    {
-     "score": "0-1",
-     "p": 0.097
+     "p": 0.119
     },
     {
      "score": "1-2",
-     "p": 0.096
+     "p": 0.094
+    },
+    {
+     "score": "0-1",
+     "p": 0.087
     },
     {
      "score": "0-2",
      "p": 0.075
     },
     {
-     "score": "1-0",
-     "p": 0.068
+     "score": "2-1",
+     "p": 0.069
     },
     {
-     "score": "2-2",
-     "p": 0.067
+     "score": "1-0",
+     "p": 0.063
     }
    ],
    "buts_attendus": [
-    1.18,
-    1.68
+    1.23,
+    1.66
    ],
-   "source": "marché seul",
+   "source": "marché + modèle",
    "marche_1n2": [
     0.259,
     0.256,
     0.485
    ],
-   "modele_1n2": null
-  },
-  {
-   "id": "E2-20261201-Plymouth-Bromley",
-   "championnat": "E2",
-   "championnat_nom": "Angleterre League One",
-   "pays": "Angleterre",
-   "date": "2026-12-01",
-   "heure": "20:45",
-   "domicile": "Plymouth",
-   "exterieur": "Bromley",
-   "p1": 0.653,
-   "pN": 0.204,
-   "p2": 0.143,
-   "plus15": 0.798,
-   "plus25": 0.579,
-   "plus35": 0.357,
-   "les2marquent": 0.523,
-   "scores": [
-    {
-     "score": "1-0",
-     "p": 0.108
-    },
-    {
-     "score": "2-0",
-     "p": 0.107
-    },
-    {
-     "score": "2-1",
-     "p": 0.1
-    },
-    {
-     "score": "1-1",
-     "p": 0.095
-    },
-    {
-     "score": "3-0",
-     "p": 0.078
-    },
-    {
-     "score": "3-1",
-     "p": 0.069
-    }
-   ],
-   "buts_attendus": [
-    2.09,
-    0.89
-   ],
-   "source": "marché seul",
-   "marche_1n2": [
-    0.653,
-    0.204,
-    0.143
-   ],
-   "modele_1n2": null
+   "modele_1n2": [
+    0.339,
+    0.253,
+    0.408
+   ]
   },
   {
    "id": "E2-20261201-Bradford-Milton_Keynes_Dons",
@@ -401,50 +359,54 @@
    "heure": "20:45",
    "domicile": "Bradford",
    "exterieur": "Milton Keynes Dons",
-   "p1": 0.455,
+   "p1": 0.452,
    "pN": 0.267,
-   "p2": 0.278,
-   "plus15": 0.759,
-   "plus25": 0.523,
-   "plus35": 0.304,
-   "les2marquent": 0.559,
+   "p2": 0.28,
+   "plus15": 0.762,
+   "plus25": 0.514,
+   "plus35": 0.293,
+   "les2marquent": 0.553,
    "scores": [
     {
      "score": "1-1",
-     "p": 0.123
+     "p": 0.126
     },
     {
      "score": "1-0",
-     "p": 0.102
+     "p": 0.096
     },
     {
      "score": "2-1",
      "p": 0.093
     },
     {
-     "score": "0-1",
-     "p": 0.076
-    },
-    {
      "score": "2-0",
-     "p": 0.073
+     "p": 0.077
     },
     {
-     "score": "1-2",
-     "p": 0.068
+     "score": "0-0",
+     "p": 0.071
+    },
+    {
+     "score": "0-1",
+     "p": 0.071
     }
    ],
    "buts_attendus": [
     1.55,
-    1.18
+    1.17
    ],
-   "source": "marché seul",
+   "source": "marché + modèle",
    "marche_1n2": [
     0.455,
     0.267,
     0.278
    ],
-   "modele_1n2": null
+   "modele_1n2": [
+    0.444,
+    0.268,
+    0.288
+   ]
   },
   {
    "id": "E2-20261201-Blackpool-Luton",
@@ -455,42 +417,42 @@
    "heure": "20:45",
    "domicile": "Blackpool",
    "exterieur": "Luton",
-   "p1": 0.217,
-   "pN": 0.219,
-   "p2": 0.564,
-   "plus15": 0.811,
-   "plus25": 0.601,
-   "plus35": 0.379,
-   "les2marquent": 0.586,
+   "p1": 0.207,
+   "pN": 0.221,
+   "p2": 0.572,
+   "plus15": 0.827,
+   "plus25": 0.611,
+   "plus35": 0.388,
+   "les2marquent": 0.594,
    "scores": [
     {
      "score": "1-1",
-     "p": 0.099
+     "p": 0.101
     },
     {
      "score": "1-2",
      "p": 0.099
     },
     {
-     "score": "0-1",
-     "p": 0.093
+     "score": "0-2",
+     "p": 0.086
     },
     {
-     "score": "0-2",
-     "p": 0.084
+     "score": "0-1",
+     "p": 0.082
     },
     {
      "score": "1-3",
-     "p": 0.064
+     "p": 0.066
     },
     {
-     "score": "2-2",
-     "p": 0.062
+     "score": "0-3",
+     "p": 0.058
     }
    ],
    "buts_attendus": [
     1.14,
-    1.95
+    2.01
    ],
    "source": "marché + modèle",
    "marche_1n2": [
@@ -499,9 +461,9 @@
     0.602
    ],
    "modele_1n2": [
-    0.345,
-    0.243,
-    0.411
+    0.294,
+    0.254,
+    0.452
    ]
   },
   {
@@ -513,42 +475,42 @@
    "heure": "20:45",
    "domicile": "Barnsley",
    "exterieur": "Wycombe",
-   "p1": 0.343,
-   "pN": 0.242,
-   "p2": 0.414,
-   "plus15": 0.829,
-   "plus25": 0.627,
-   "plus35": 0.408,
-   "les2marquent": 0.644,
+   "p1": 0.333,
+   "pN": 0.245,
+   "p2": 0.422,
+   "plus15": 0.841,
+   "plus25": 0.634,
+   "plus35": 0.413,
+   "les2marquent": 0.652,
    "scores": [
     {
      "score": "1-1",
-     "p": 0.104
+     "p": 0.108
     },
     {
      "score": "1-2",
-     "p": 0.087
+     "p": 0.088
     },
     {
      "score": "2-1",
-     "p": 0.078
+     "p": 0.077
     },
     {
      "score": "2-2",
-     "p": 0.076
+     "p": 0.07
     },
     {
      "score": "0-1",
-     "p": 0.071
+     "p": 0.062
     },
     {
-     "score": "1-0",
-     "p": 0.064
+     "score": "0-2",
+     "p": 0.056
     }
    ],
    "buts_attendus": [
     1.52,
-    1.68
+    1.73
    ],
    "source": "marché + modèle",
    "marche_1n2": [
@@ -557,9 +519,67 @@
     0.418
    ],
    "modele_1n2": [
-    0.384,
-    0.218,
-    0.398
+    0.333,
+    0.232,
+    0.435
+   ]
+  },
+  {
+   "id": "E2-20261201-Plymouth-Bromley",
+   "championnat": "E2",
+   "championnat_nom": "Angleterre League One",
+   "pays": "Angleterre",
+   "date": "2026-12-01",
+   "heure": "20:45",
+   "domicile": "Plymouth",
+   "exterieur": "Bromley",
+   "p1": 0.675,
+   "pN": 0.193,
+   "p2": 0.133,
+   "plus15": 0.82,
+   "plus25": 0.601,
+   "plus35": 0.378,
+   "les2marquent": 0.527,
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.11
+    },
+    {
+     "score": "2-1",
+     "p": 0.098
+    },
+    {
+     "score": "1-0",
+     "p": 0.096
+    },
+    {
+     "score": "1-1",
+     "p": 0.091
+    },
+    {
+     "score": "3-0",
+     "p": 0.082
+    },
+    {
+     "score": "3-1",
+     "p": 0.072
+    }
+   ],
+   "buts_attendus": [
+    2.23,
+    0.89
+   ],
+   "source": "marché + modèle",
+   "marche_1n2": [
+    0.653,
+    0.204,
+    0.143
+   ],
+   "modele_1n2": [
+    0.762,
+    0.147,
+    0.091
    ]
   },
   {
@@ -571,42 +591,42 @@
    "heure": "20:45",
    "domicile": "Burton",
    "exterieur": "Wigan",
-   "p1": 0.342,
-   "pN": 0.276,
-   "p2": 0.381,
-   "plus15": 0.726,
-   "plus25": 0.481,
-   "plus35": 0.266,
-   "les2marquent": 0.532,
+   "p1": 0.346,
+   "pN": 0.278,
+   "p2": 0.376,
+   "plus15": 0.746,
+   "plus25": 0.493,
+   "plus35": 0.274,
+   "les2marquent": 0.545,
    "scores": [
     {
      "score": "1-1",
-     "p": 0.128
+     "p": 0.132
     },
     {
      "score": "0-1",
-     "p": 0.103
+     "p": 0.09
     },
     {
      "score": "1-0",
-     "p": 0.096
+     "p": 0.086
     },
     {
      "score": "1-2",
-     "p": 0.083
+     "p": 0.084
     },
     {
      "score": "2-1",
-     "p": 0.078
+     "p": 0.08
     },
     {
      "score": "0-0",
-     "p": 0.075
+     "p": 0.078
     }
    ],
    "buts_attendus": [
-    1.24,
-    1.32
+    1.29,
+    1.35
    ],
    "source": "marché + modèle",
    "marche_1n2": [
@@ -615,237 +635,9 @@
     0.403
    ],
    "modele_1n2": [
-    0.426,
-    0.28,
-    0.294
-   ]
-  },
-  {
-   "id": "E3-20261201-Grimsby-Colchester",
-   "championnat": "E3",
-   "championnat_nom": "Angleterre League Two",
-   "pays": "Angleterre",
-   "date": "2026-12-01",
-   "heure": "20:45",
-   "domicile": "Grimsby",
-   "exterieur": "Colchester",
-   "p1": 0.564,
-   "pN": 0.228,
-   "p2": 0.208,
-   "plus15": 0.795,
-   "plus25": 0.574,
-   "plus35": 0.351,
-   "les2marquent": 0.565,
-   "scores": [
-    {
-     "score": "1-1",
-     "p": 0.105
-    },
-    {
-     "score": "1-0",
-     "p": 0.1
-    },
-    {
-     "score": "2-1",
-     "p": 0.099
-    },
-    {
-     "score": "2-0",
-     "p": 0.089
-    },
-    {
-     "score": "3-1",
-     "p": 0.063
-    },
-    {
-     "score": "2-2",
-     "p": 0.059
-    }
-   ],
-   "buts_attendus": [
-    1.89,
-    1.08
-   ],
-   "source": "marché + modèle",
-   "marche_1n2": [
-    0.591,
-    0.222,
-    0.187
-   ],
-   "modele_1n2": [
-    0.457,
-    0.254,
-    0.29
-   ]
-  },
-  {
-   "id": "E3-20261201-Northampton-Fleetwood_Town",
-   "championnat": "E3",
-   "championnat_nom": "Angleterre League Two",
-   "pays": "Angleterre",
-   "date": "2026-12-01",
-   "heure": "20:45",
-   "domicile": "Northampton",
-   "exterieur": "Fleetwood Town",
-   "p1": 0.292,
-   "pN": 0.283,
-   "p2": 0.425,
-   "plus15": 0.719,
-   "plus25": 0.469,
-   "plus35": 0.256,
-   "les2marquent": 0.521,
-   "scores": [
-    {
-     "score": "1-1",
-     "p": 0.131
-    },
-    {
-     "score": "0-1",
-     "p": 0.111
-    },
-    {
-     "score": "1-0",
-     "p": 0.089
-    },
-    {
-     "score": "1-2",
-     "p": 0.089
-    },
-    {
-     "score": "0-0",
-     "p": 0.081
-    },
-    {
-     "score": "0-2",
-     "p": 0.073
-    }
-   ],
-   "buts_attendus": [
-    1.12,
-    1.39
-   ],
-   "source": "marché seul",
-   "marche_1n2": [
-    0.292,
-    0.283,
-    0.425
-   ],
-   "modele_1n2": null
-  },
-  {
-   "id": "E3-20261201-Newport_County-Walsall",
-   "championnat": "E3",
-   "championnat_nom": "Angleterre League Two",
-   "pays": "Angleterre",
-   "date": "2026-12-01",
-   "heure": "20:45",
-   "domicile": "Newport County",
-   "exterieur": "Walsall",
-   "p1": 0.384,
-   "pN": 0.262,
-   "p2": 0.354,
-   "plus15": 0.764,
-   "plus25": 0.529,
-   "plus35": 0.309,
-   "les2marquent": 0.57,
-   "scores": [
-    {
-     "score": "1-1",
-     "p": 0.121
-    },
-    {
-     "score": "1-0",
-     "p": 0.09
-    },
-    {
-     "score": "0-1",
-     "p": 0.086
-    },
-    {
-     "score": "2-1",
-     "p": 0.085
-    },
-    {
-     "score": "1-2",
-     "p": 0.081
-    },
-    {
-     "score": "2-2",
-     "p": 0.065
-    }
-   ],
-   "buts_attendus": [
-    1.42,
-    1.35
-   ],
-   "source": "marché + modèle",
-   "marche_1n2": [
-    0.404,
-    0.265,
-    0.331
-   ],
-   "modele_1n2": [
-    0.302,
-    0.249,
-    0.449
-   ]
-  },
-  {
-   "id": "E3-20261201-Gillingham-Swindon",
-   "championnat": "E3",
-   "championnat_nom": "Angleterre League Two",
-   "pays": "Angleterre",
-   "date": "2026-12-01",
-   "heure": "20:45",
-   "domicile": "Gillingham",
-   "exterieur": "Swindon",
-   "p1": 0.435,
-   "pN": 0.253,
-   "p2": 0.312,
-   "plus15": 0.782,
-   "plus25": 0.555,
-   "plus35": 0.333,
-   "les2marquent": 0.585,
-   "scores": [
-    {
-     "score": "1-1",
-     "p": 0.116
-    },
-    {
-     "score": "2-1",
-     "p": 0.091
-    },
-    {
-     "score": "1-0",
-     "p": 0.09
-    },
-    {
-     "score": "0-1",
-     "p": 0.075
-    },
-    {
-     "score": "1-2",
-     "p": 0.074
-    },
-    {
-     "score": "2-2",
-     "p": 0.067
-    }
-   ],
-   "buts_attendus": [
-    1.58,
-    1.3
-   ],
-   "source": "marché + modèle",
-   "marche_1n2": [
-    0.475,
-    0.261,
-    0.263
-   ],
-   "modele_1n2": [
-    0.274,
-    0.222,
-    0.505
+    0.448,
+    0.288,
+    0.265
    ]
   },
   {
@@ -857,42 +649,42 @@
    "heure": "20:45",
    "domicile": "Oldham",
    "exterieur": "Bristol Rvs",
-   "p1": 0.409,
-   "pN": 0.268,
-   "p2": 0.323,
-   "plus15": 0.743,
-   "plus25": 0.501,
-   "plus35": 0.283,
-   "les2marquent": 0.546,
+   "p1": 0.399,
+   "pN": 0.273,
+   "p2": 0.328,
+   "plus15": 0.757,
+   "plus25": 0.507,
+   "plus35": 0.287,
+   "les2marquent": 0.555,
    "scores": [
     {
      "score": "1-1",
-     "p": 0.125
+     "p": 0.129
     },
     {
      "score": "1-0",
-     "p": 0.101
-    },
-    {
-     "score": "0-1",
-     "p": 0.088
+     "p": 0.09
     },
     {
      "score": "2-1",
      "p": 0.087
     },
     {
+     "score": "0-1",
+     "p": 0.08
+    },
+    {
      "score": "1-2",
-     "p": 0.075
+     "p": 0.078
     },
     {
      "score": "0-0",
-     "p": 0.068
+     "p": 0.074
     }
    ],
    "buts_attendus": [
-    1.41,
-    1.23
+    1.42,
+    1.27
    ],
    "source": "marché + modèle",
    "marche_1n2": [
@@ -901,9 +693,183 @@
     0.346
    ],
    "modele_1n2": [
-    0.525,
-    0.244,
-    0.231
+    0.473,
+    0.268,
+    0.258
+   ]
+  },
+  {
+   "id": "E3-20261201-Accrington-Crewe",
+   "championnat": "E3",
+   "championnat_nom": "Angleterre League Two",
+   "pays": "Angleterre",
+   "date": "2026-12-01",
+   "heure": "20:45",
+   "domicile": "Accrington",
+   "exterieur": "Crewe",
+   "p1": 0.447,
+   "pN": 0.274,
+   "p2": 0.279,
+   "plus15": 0.744,
+   "plus25": 0.489,
+   "plus35": 0.271,
+   "les2marquent": 0.535,
+   "scores": [
+    {
+     "score": "1-1",
+     "p": 0.13
+    },
+    {
+     "score": "1-0",
+     "p": 0.102
+    },
+    {
+     "score": "2-1",
+     "p": 0.092
+    },
+    {
+     "score": "2-0",
+     "p": 0.079
+    },
+    {
+     "score": "0-0",
+     "p": 0.079
+    },
+    {
+     "score": "0-1",
+     "p": 0.075
+    }
+   ],
+   "buts_attendus": [
+    1.49,
+    1.13
+   ],
+   "source": "marché + modèle",
+   "marche_1n2": [
+    0.455,
+    0.276,
+    0.269
+   ],
+   "modele_1n2": [
+    0.412,
+    0.268,
+    0.32
+   ]
+  },
+  {
+   "id": "E3-20261201-Barnet-Rotherham",
+   "championnat": "E3",
+   "championnat_nom": "Angleterre League Two",
+   "pays": "Angleterre",
+   "date": "2026-12-01",
+   "heure": "20:45",
+   "domicile": "Barnet",
+   "exterieur": "Rotherham",
+   "p1": 0.574,
+   "pN": 0.225,
+   "p2": 0.201,
+   "plus15": 0.824,
+   "plus25": 0.606,
+   "plus35": 0.383,
+   "les2marquent": 0.59,
+   "scores": [
+    {
+     "score": "1-1",
+     "p": 0.104
+    },
+    {
+     "score": "2-1",
+     "p": 0.099
+    },
+    {
+     "score": "2-0",
+     "p": 0.087
+    },
+    {
+     "score": "1-0",
+     "p": 0.083
+    },
+    {
+     "score": "3-1",
+     "p": 0.066
+    },
+    {
+     "score": "3-0",
+     "p": 0.059
+    }
+   ],
+   "buts_attendus": [
+    2.01,
+    1.12
+   ],
+   "source": "marché + modèle",
+   "marche_1n2": [
+    0.565,
+    0.231,
+    0.204
+   ],
+   "modele_1n2": [
+    0.608,
+    0.201,
+    0.19
+   ]
+  },
+  {
+   "id": "E3-20261201-Cheltenham-Rochdale",
+   "championnat": "E3",
+   "championnat_nom": "Angleterre League Two",
+   "pays": "Angleterre",
+   "date": "2026-12-01",
+   "heure": "20:45",
+   "domicile": "Cheltenham",
+   "exterieur": "Rochdale",
+   "p1": 0.452,
+   "pN": 0.257,
+   "p2": 0.291,
+   "plus15": 0.805,
+   "plus25": 0.576,
+   "plus35": 0.353,
+   "les2marquent": 0.604,
+   "scores": [
+    {
+     "score": "1-1",
+     "p": 0.118
+    },
+    {
+     "score": "2-1",
+     "p": 0.093
+    },
+    {
+     "score": "1-0",
+     "p": 0.078
+    },
+    {
+     "score": "1-2",
+     "p": 0.072
+    },
+    {
+     "score": "2-0",
+     "p": 0.069
+    },
+    {
+     "score": "2-2",
+     "p": 0.064
+    }
+   ],
+   "buts_attendus": [
+    1.67,
+    1.31
+   ],
+   "source": "marché + modèle",
+   "marche_1n2": [
+    0.433,
+    0.267,
+    0.3
+   ],
+   "modele_1n2": [
+    0.529,
+    0.215,
+    0.256
    ]
   },
   {
@@ -915,215 +881,53 @@
    "heure": "20:45",
    "domicile": "Chesterfield",
    "exterieur": "Exeter",
-   "p1": 0.606,
-   "pN": 0.226,
-   "p2": 0.168,
-   "plus15": 0.762,
-   "plus25": 0.527,
-   "plus35": 0.306,
-   "les2marquent": 0.504,
+   "p1": 0.561,
+   "pN": 0.256,
+   "p2": 0.184,
+   "plus15": 0.72,
+   "plus25": 0.46,
+   "plus35": 0.246,
+   "les2marquent": 0.47,
    "scores": [
     {
      "score": "1-0",
+     "p": 0.13
+    },
+    {
+     "score": "1-1",
      "p": 0.12
     },
     {
      "score": "2-0",
-     "p": 0.107
-    },
-    {
-     "score": "1-1",
-     "p": 0.106
+     "p": 0.111
     },
     {
      "score": "2-1",
-     "p": 0.099
+     "p": 0.095
     },
     {
-     "score": "3-0",
-     "p": 0.07
+     "score": "0-0",
+     "p": 0.087
     },
     {
-     "score": "3-1",
-     "p": 0.062
+     "score": "0-1",
+     "p": 0.063
     }
    ],
    "buts_attendus": [
-    1.87,
-    0.89
+    1.66,
+    0.85
    ],
-   "source": "marché seul",
+   "source": "marché + modèle",
    "marche_1n2": [
     0.606,
     0.226,
     0.168
    ],
-   "modele_1n2": null
-  },
-  {
-   "id": "E3-20261201-Cheltenham-Rochdale",
-   "championnat": "E3",
-   "championnat_nom": "Angleterre League Two",
-   "pays": "Angleterre",
-   "date": "2026-12-01",
-   "heure": "20:45",
-   "domicile": "Cheltenham",
-   "exterieur": "Rochdale",
-   "p1": 0.433,
-   "pN": 0.267,
-   "p2": 0.3,
-   "plus15": 0.777,
-   "plus25": 0.547,
-   "plus35": 0.326,
-   "les2marquent": 0.583,
-   "scores": [
-    {
-     "score": "1-1",
-     "p": 0.122
-    },
-    {
-     "score": "2-1",
-     "p": 0.091
-    },
-    {
-     "score": "1-0",
-     "p": 0.091
-    },
-    {
-     "score": "0-1",
-     "p": 0.074
-    },
-    {
-     "score": "1-2",
-     "p": 0.072
-    },
-    {
-     "score": "2-2",
-     "p": 0.07
-    }
-   ],
-   "buts_attendus": [
-    1.56,
-    1.27
-   ],
-   "source": "marché seul",
-   "marche_1n2": [
-    0.433,
-    0.267,
-    0.3
-   ],
-   "modele_1n2": null
-  },
-  {
-   "id": "E3-20261201-Barnet-Rotherham",
-   "championnat": "E3",
-   "championnat_nom": "Angleterre League Two",
-   "pays": "Angleterre",
-   "date": "2026-12-01",
-   "heure": "20:45",
-   "domicile": "Barnet",
-   "exterieur": "Rotherham",
-   "p1": 0.565,
-   "pN": 0.231,
-   "p2": 0.204,
-   "plus15": 0.806,
-   "plus25": 0.589,
-   "plus35": 0.367,
-   "les2marquent": 0.578,
-   "scores": [
-    {
-     "score": "1-1",
-     "p": 0.105
-    },
-    {
-     "score": "2-1",
-     "p": 0.1
-    },
-    {
-     "score": "1-0",
-     "p": 0.095
-    },
-    {
-     "score": "2-0",
-     "p": 0.086
-    },
-    {
-     "score": "3-1",
-     "p": 0.064
-    },
-    {
-     "score": "2-2",
-     "p": 0.063
-    }
-   ],
-   "buts_attendus": [
-    1.93,
-    1.1
-   ],
-   "source": "marché seul",
-   "marche_1n2": [
-    0.565,
-    0.231,
-    0.204
-   ],
-   "modele_1n2": null
-  },
-  {
-   "id": "E3-20261201-Accrington-Crewe",
-   "championnat": "E3",
-   "championnat_nom": "Angleterre League Two",
-   "pays": "Angleterre",
-   "date": "2026-12-01",
-   "heure": "20:45",
-   "domicile": "Accrington",
-   "exterieur": "Crewe",
-   "p1": 0.429,
-   "pN": 0.273,
-   "p2": 0.298,
-   "plus15": 0.721,
-   "plus25": 0.473,
-   "plus35": 0.258,
-   "les2marquent": 0.52,
-   "scores": [
-    {
-     "score": "1-1",
-     "p": 0.127
-    },
-    {
-     "score": "1-0",
-     "p": 0.112
-    },
-    {
-     "score": "0-1",
-     "p": 0.09
-    },
-    {
-     "score": "2-1",
-     "p": 0.089
-    },
-    {
-     "score": "0-0",
-     "p": 0.077
-    },
-    {
-     "score": "2-0",
-     "p": 0.073
-    }
-   ],
-   "buts_attendus": [
-    1.4,
-    1.13
-   ],
-   "source": "marché + modèle",
-   "marche_1n2": [
-    0.455,
-    0.276,
-    0.269
-   ],
    "modele_1n2": [
-    0.322,
-    0.263,
-    0.415
+    0.38,
+    0.373,
+    0.247
    ]
   },
   {
@@ -1135,50 +939,286 @@
    "heure": "20:45",
    "domicile": "Crawley Town",
    "exterieur": "Port Vale",
-   "p1": 0.266,
-   "pN": 0.269,
-   "p2": 0.465,
-   "plus15": 0.759,
-   "plus25": 0.522,
-   "plus35": 0.303,
-   "les2marquent": 0.557,
+   "p1": 0.278,
+   "pN": 0.274,
+   "p2": 0.449,
+   "plus15": 0.751,
+   "plus25": 0.498,
+   "plus35": 0.279,
+   "les2marquent": 0.542,
    "scores": [
     {
      "score": "1-1",
-     "p": 0.124
+     "p": 0.13
     },
     {
      "score": "0-1",
-     "p": 0.102
+     "p": 0.099
     },
     {
      "score": "1-2",
-     "p": 0.094
+     "p": 0.092
     },
     {
      "score": "0-2",
-     "p": 0.075
+     "p": 0.078
+    },
+    {
+     "score": "0-0",
+     "p": 0.077
     },
     {
      "score": "1-0",
      "p": 0.073
-    },
-    {
-     "score": "2-1",
-     "p": 0.066
     }
    ],
    "buts_attendus": [
-    1.15,
-    1.57
+    1.14,
+    1.51
    ],
-   "source": "marché seul",
+   "source": "marché + modèle",
    "marche_1n2": [
     0.266,
     0.269,
     0.465
    ],
-   "modele_1n2": null
+   "modele_1n2": [
+    0.323,
+    0.293,
+    0.384
+   ]
+  },
+  {
+   "id": "E3-20261201-Gillingham-Swindon",
+   "championnat": "E3",
+   "championnat_nom": "Angleterre League Two",
+   "pays": "Angleterre",
+   "date": "2026-12-01",
+   "heure": "20:45",
+   "domicile": "Gillingham",
+   "exterieur": "Swindon",
+   "p1": 0.458,
+   "pN": 0.262,
+   "p2": 0.28,
+   "plus15": 0.785,
+   "plus25": 0.545,
+   "plus35": 0.323,
+   "les2marquent": 0.578,
+   "scores": [
+    {
+     "score": "1-1",
+     "p": 0.123
+    },
+    {
+     "score": "2-1",
+     "p": 0.094
+    },
+    {
+     "score": "1-0",
+     "p": 0.087
+    },
+    {
+     "score": "2-0",
+     "p": 0.074
+    },
+    {
+     "score": "1-2",
+     "p": 0.07
+    },
+    {
+     "score": "0-1",
+     "p": 0.064
+    }
+   ],
+   "buts_attendus": [
+    1.62,
+    1.23
+   ],
+   "source": "marché + modèle",
+   "marche_1n2": [
+    0.475,
+    0.261,
+    0.263
+   ],
+   "modele_1n2": [
+    0.389,
+    0.263,
+    0.348
+   ]
+  },
+  {
+   "id": "E3-20261201-Grimsby-Colchester",
+   "championnat": "E3",
+   "championnat_nom": "Angleterre League Two",
+   "pays": "Angleterre",
+   "date": "2026-12-01",
+   "heure": "20:45",
+   "domicile": "Grimsby",
+   "exterieur": "Colchester",
+   "p1": 0.58,
+   "pN": 0.228,
+   "p2": 0.192,
+   "plus15": 0.81,
+   "plus25": 0.583,
+   "plus35": 0.36,
+   "les2marquent": 0.568,
+   "scores": [
+    {
+     "score": "1-1",
+     "p": 0.107
+    },
+    {
+     "score": "2-1",
+     "p": 0.1
+    },
+    {
+     "score": "2-0",
+     "p": 0.093
+    },
+    {
+     "score": "1-0",
+     "p": 0.091
+    },
+    {
+     "score": "3-1",
+     "p": 0.065
+    },
+    {
+     "score": "3-0",
+     "p": 0.062
+    }
+   ],
+   "buts_attendus": [
+    1.97,
+    1.06
+   ],
+   "source": "marché + modèle",
+   "marche_1n2": [
+    0.591,
+    0.222,
+    0.187
+   ],
+   "modele_1n2": [
+    0.536,
+    0.252,
+    0.212
+   ]
+  },
+  {
+   "id": "E3-20261201-Newport_County-Walsall",
+   "championnat": "E3",
+   "championnat_nom": "Angleterre League Two",
+   "pays": "Angleterre",
+   "date": "2026-12-01",
+   "heure": "20:45",
+   "domicile": "Newport County",
+   "exterieur": "Walsall",
+   "p1": 0.385,
+   "pN": 0.267,
+   "p2": 0.347,
+   "plus15": 0.774,
+   "plus25": 0.53,
+   "plus35": 0.308,
+   "les2marquent": 0.574,
+   "scores": [
+    {
+     "score": "1-1",
+     "p": 0.126
+    },
+    {
+     "score": "2-1",
+     "p": 0.086
+    },
+    {
+     "score": "1-0",
+     "p": 0.082
+    },
+    {
+     "score": "1-2",
+     "p": 0.081
+    },
+    {
+     "score": "0-1",
+     "p": 0.077
+    },
+    {
+     "score": "0-0",
+     "p": 0.067
+    }
+   ],
+   "buts_attendus": [
+    1.44,
+    1.35
+   ],
+   "source": "marché + modèle",
+   "marche_1n2": [
+    0.404,
+    0.265,
+    0.331
+   ],
+   "modele_1n2": [
+    0.311,
+    0.275,
+    0.414
+   ]
+  },
+  {
+   "id": "E3-20261201-Northampton-Fleetwood_Town",
+   "championnat": "E3",
+   "championnat_nom": "Angleterre League Two",
+   "pays": "Angleterre",
+   "date": "2026-12-01",
+   "heure": "20:45",
+   "domicile": "Northampton",
+   "exterieur": "Fleetwood Town",
+   "p1": 0.3,
+   "pN": 0.296,
+   "p2": 0.404,
+   "plus15": 0.692,
+   "plus25": 0.424,
+   "plus35": 0.217,
+   "les2marquent": 0.489,
+   "scores": [
+    {
+     "score": "1-1",
+     "p": 0.139
+    },
+    {
+     "score": "0-1",
+     "p": 0.113
+    },
+    {
+     "score": "0-0",
+     "p": 0.102
+    },
+    {
+     "score": "1-0",
+     "p": 0.093
+    },
+    {
+     "score": "1-2",
+     "p": 0.084
+    },
+    {
+     "score": "0-2",
+     "p": 0.076
+    }
+   ],
+   "buts_attendus": [
+    1.08,
+    1.29
+   ],
+   "source": "marché + modèle",
+   "marche_1n2": [
+    0.292,
+    0.283,
+    0.425
+   ],
+   "modele_1n2": [
+    0.329,
+    0.351,
+    0.321
+   ]
   },
   {
    "id": "E3-20261201-York-Shrewsbury",
@@ -1189,13 +1229,13 @@
    "heure": "20:45",
    "domicile": "York",
    "exterieur": "Shrewsbury",
-   "p1": 0.512,
-   "pN": 0.253,
-   "p2": 0.234,
-   "plus15": 0.768,
-   "plus25": 0.534,
-   "plus35": 0.313,
-   "les2marquent": 0.552,
+   "p1": 0.532,
+   "pN": 0.247,
+   "p2": 0.222,
+   "plus15": 0.78,
+   "plus25": 0.539,
+   "plus35": 0.317,
+   "les2marquent": 0.551,
    "scores": [
     {
      "score": "1-1",
@@ -1203,36 +1243,40 @@
     },
     {
      "score": "1-0",
-     "p": 0.105
+     "p": 0.099
     },
     {
      "score": "2-1",
-     "p": 0.097
+     "p": 0.098
     },
     {
      "score": "2-0",
-     "p": 0.084
+     "p": 0.091
     },
     {
-     "score": "0-1",
-     "p": 0.067
+     "score": "0-0",
+     "p": 0.064
     },
     {
-     "score": "2-2",
-     "p": 0.061
+     "score": "1-2",
+     "p": 0.059
     }
    ],
    "buts_attendus": [
-    1.69,
-    1.09
+    1.76,
+    1.07
    ],
-   "source": "marché seul",
+   "source": "marché + modèle",
    "marche_1n2": [
     0.512,
     0.253,
     0.234
    ],
-   "modele_1n2": null
+   "modele_1n2": [
+    0.608,
+    0.22,
+    0.172
+   ]
   },
   {
    "id": "SC1-20261201-Dunfermline-Arbroath",
@@ -1243,42 +1287,42 @@
    "heure": "20:45",
    "domicile": "Dunfermline",
    "exterieur": "Arbroath",
-   "p1": 0.618,
-   "pN": 0.233,
-   "p2": 0.149,
-   "plus15": 0.774,
-   "plus25": 0.502,
-   "plus35": 0.28,
-   "les2marquent": 0.477,
+   "p1": 0.634,
+   "pN": 0.231,
+   "p2": 0.135,
+   "plus15": 0.763,
+   "plus25": 0.49,
+   "plus35": 0.27,
+   "les2marquent": 0.455,
    "scores": [
     {
      "score": "2-0",
-     "p": 0.131
-    },
-    {
-     "score": "1-1",
-     "p": 0.114
+     "p": 0.137
     },
     {
      "score": "1-0",
-     "p": 0.109
+     "p": 0.117
+    },
+    {
+     "score": "1-1",
+     "p": 0.112
     },
     {
      "score": "2-1",
-     "p": 0.094
+     "p": 0.093
     },
     {
      "score": "0-0",
-     "p": 0.082
+     "p": 0.085
     },
     {
      "score": "3-0",
-     "p": 0.075
+     "p": 0.08
     }
    ],
    "buts_attendus": [
     1.93,
-    0.8
+    0.74
    ],
    "source": "marché + modèle",
    "marche_1n2": [
@@ -1287,9 +1331,9 @@
     0.131
    ],
    "modele_1n2": [
-    0.451,
-    0.325,
-    0.224
+    0.532,
+    0.316,
+    0.152
    ]
   },
   {
@@ -1301,29 +1345,29 @@
    "heure": "20:45",
    "domicile": "Morton",
    "exterieur": "Ayr",
-   "p1": 0.32,
-   "pN": 0.298,
-   "p2": 0.382,
-   "plus15": 0.744,
-   "plus25": 0.454,
-   "plus35": 0.24,
-   "les2marquent": 0.523,
+   "p1": 0.314,
+   "pN": 0.293,
+   "p2": 0.393,
+   "plus15": 0.754,
+   "plus25": 0.469,
+   "plus35": 0.253,
+   "les2marquent": 0.534,
    "scores": [
     {
      "score": "1-1",
-     "p": 0.146
+     "p": 0.144
     },
     {
      "score": "0-0",
-     "p": 0.102
+     "p": 0.096
     },
     {
      "score": "1-2",
-     "p": 0.084
+     "p": 0.086
     },
     {
      "score": "0-1",
-     "p": 0.082
+     "p": 0.081
     },
     {
      "score": "0-2",
@@ -1331,12 +1375,12 @@
     },
     {
      "score": "2-1",
-     "p": 0.077
+     "p": 0.076
     }
    ],
    "buts_attendus": [
-    1.2,
-    1.34
+    1.21,
+    1.39
    ],
    "source": "marché + modèle",
    "marche_1n2": [
@@ -1345,9 +1389,9 @@
     0.407
    ],
    "modele_1n2": [
-    0.368,
-    0.348,
-    0.284
+    0.336,
+    0.323,
+    0.341
    ]
   },
   {
@@ -1360,49 +1404,53 @@
    "domicile": "Coventry",
    "exterieur": "Ipswich",
    "p1": 0.394,
-   "pN": 0.272,
-   "p2": 0.334,
-   "plus15": 0.806,
-   "plus25": 0.558,
-   "plus35": 0.334,
-   "les2marquent": 0.601,
+   "pN": 0.263,
+   "p2": 0.343,
+   "plus15": 0.821,
+   "plus25": 0.591,
+   "plus35": 0.367,
+   "les2marquent": 0.625,
    "scores": [
     {
      "score": "1-1",
-     "p": 0.129
+     "p": 0.121
     },
     {
      "score": "2-1",
-     "p": 0.088
+     "p": 0.087
     },
     {
      "score": "1-2",
-     "p": 0.08
+     "p": 0.081
     },
     {
-     "score": "0-0",
-     "p": 0.07
+     "score": "2-2",
+     "p": 0.065
     },
     {
      "score": "1-0",
-     "p": 0.066
+     "p": 0.064
     },
     {
      "score": "2-0",
-     "p": 0.065
+     "p": 0.059
     }
    ],
    "buts_attendus": [
-    1.54,
-    1.4
+    1.59,
+    1.47
    ],
-   "source": "marché seul",
+   "source": "marché + modèle",
    "marche_1n2": [
     0.394,
     0.272,
     0.334
    ],
-   "modele_1n2": null
+   "modele_1n2": [
+    0.393,
+    0.23,
+    0.377
+   ]
   },
   {
    "id": "E2-20261201-Reading-Doncaster",
@@ -1413,41 +1461,41 @@
    "heure": "21:00",
    "domicile": "Reading",
    "exterieur": "Doncaster",
-   "p1": 0.609,
+   "p1": 0.617,
    "pN": 0.211,
-   "p2": 0.18,
-   "plus15": 0.815,
-   "plus25": 0.605,
-   "plus35": 0.384,
-   "les2marquent": 0.571,
+   "p2": 0.172,
+   "plus15": 0.829,
+   "plus25": 0.615,
+   "plus35": 0.393,
+   "les2marquent": 0.577,
    "scores": [
     {
      "score": "2-1",
-     "p": 0.1
+     "p": 0.099
     },
     {
      "score": "1-1",
-     "p": 0.096
-    },
-    {
-     "score": "1-0",
-     "p": 0.095
+     "p": 0.097
     },
     {
      "score": "2-0",
-     "p": 0.091
+     "p": 0.094
+    },
+    {
+     "score": "1-0",
+     "p": 0.085
     },
     {
      "score": "3-1",
-     "p": 0.069
+     "p": 0.07
     },
     {
      "score": "3-0",
-     "p": 0.065
+     "p": 0.067
     }
    ],
    "buts_attendus": [
-    2.06,
+    2.13,
     1.05
    ],
    "source": "marché + modèle",
@@ -1457,9 +1505,9 @@
     0.17
    ],
    "modele_1n2": [
-    0.563,
-    0.219,
-    0.218
+    0.6,
+    0.221,
+    0.179
    ]
   },
   {
@@ -1471,17 +1519,17 @@
    "heure": "19:00",
    "domicile": "Sociedad",
    "exterieur": "Real Madrid",
-   "p1": 0.183,
-   "pN": 0.189,
-   "p2": 0.628,
-   "plus15": 0.879,
-   "plus25": 0.706,
-   "plus35": 0.495,
-   "les2marquent": 0.649,
+   "p1": 0.171,
+   "pN": 0.187,
+   "p2": 0.643,
+   "plus15": 0.889,
+   "plus25": 0.716,
+   "plus35": 0.507,
+   "les2marquent": 0.652,
    "scores": [
     {
      "score": "1-2",
-     "p": 0.094
+     "p": 0.092
     },
     {
      "score": "1-1",
@@ -1489,24 +1537,24 @@
     },
     {
      "score": "1-3",
-     "p": 0.075
+     "p": 0.076
     },
     {
      "score": "0-2",
-     "p": 0.075
-    },
-    {
-     "score": "0-1",
-     "p": 0.062
+     "p": 0.076
     },
     {
      "score": "0-3",
-     "p": 0.06
+     "p": 0.062
+    },
+    {
+     "score": "0-1",
+     "p": 0.056
     }
    ],
    "buts_attendus": [
-    1.25,
-    2.4
+    1.23,
+    2.48
    ],
    "source": "marché + modèle",
    "marche_1n2": [
@@ -1515,9 +1563,9 @@
     0.657
    ],
    "modele_1n2": [
-    0.27,
-    0.221,
-    0.509
+    0.206,
+    0.208,
+    0.585
    ]
   },
   {
@@ -1529,33 +1577,33 @@
    "heure": "20:30",
    "domicile": "Liverpool",
    "exterieur": "Sunderland",
-   "p1": 0.685,
-   "pN": 0.192,
-   "p2": 0.123,
-   "plus15": 0.821,
-   "plus25": 0.587,
-   "plus35": 0.361,
-   "les2marquent": 0.505,
+   "p1": 0.703,
+   "pN": 0.186,
+   "p2": 0.11,
+   "plus15": 0.809,
+   "plus25": 0.578,
+   "plus35": 0.353,
+   "les2marquent": 0.482,
    "scores": [
     {
      "score": "2-0",
-     "p": 0.122
-    },
-    {
-     "score": "2-1",
-     "p": 0.095
+     "p": 0.126
     },
     {
      "score": "1-0",
-     "p": 0.095
+     "p": 0.104
     },
     {
-     "score": "1-1",
-     "p": 0.093
+     "score": "2-1",
+     "p": 0.094
     },
     {
      "score": "3-0",
-     "p": 0.087
+     "p": 0.093
+    },
+    {
+     "score": "1-1",
+     "p": 0.089
     },
     {
      "score": "3-1",
@@ -1564,7 +1612,7 @@
    ],
    "buts_attendus": [
     2.25,
-    0.82
+    0.77
    ],
    "source": "marché + modèle",
    "marche_1n2": [
@@ -1573,9 +1621,9 @@
     0.102
    ],
    "modele_1n2": [
-    0.52,
-    0.275,
-    0.205
+    0.611,
+    0.245,
+    0.144
    ]
   },
   {
@@ -1587,50 +1635,54 @@
    "heure": "20:30",
    "domicile": "Hull",
    "exterieur": "Nott'm Forest",
-   "p1": 0.246,
-   "pN": 0.269,
-   "p2": 0.485,
-   "plus15": 0.762,
-   "plus25": 0.496,
-   "plus35": 0.276,
-   "les2marquent": 0.533,
+   "p1": 0.293,
+   "pN": 0.276,
+   "p2": 0.431,
+   "plus15": 0.737,
+   "plus25": 0.472,
+   "plus35": 0.255,
+   "les2marquent": 0.523,
    "scores": [
     {
      "score": "1-1",
-     "p": 0.13
+     "p": 0.133
     },
     {
      "score": "0-1",
-     "p": 0.096
+     "p": 0.1
     },
     {
      "score": "1-2",
-     "p": 0.094
-    },
-    {
-     "score": "0-2",
-     "p": 0.093
+     "p": 0.089
     },
     {
      "score": "0-0",
-     "p": 0.083
+     "p": 0.085
     },
     {
-     "score": "2-1",
-     "p": 0.065
+     "score": "0-2",
+     "p": 0.081
+    },
+    {
+     "score": "1-0",
+     "p": 0.078
     }
    ],
    "buts_attendus": [
-    1.08,
-    1.61
+    1.14,
+    1.44
    ],
-   "source": "marché seul",
+   "source": "marché + modèle",
    "marche_1n2": [
     0.246,
     0.269,
     0.485
    ],
-   "modele_1n2": null
+   "modele_1n2": [
+    0.48,
+    0.302,
+    0.218
+   ]
   },
   {
    "id": "E0-20261202-Chelsea-Crystal_Palace",
@@ -1641,42 +1693,42 @@
    "heure": "20:30",
    "domicile": "Chelsea",
    "exterieur": "Crystal Palace",
-   "p1": 0.581,
-   "pN": 0.229,
-   "p2": 0.19,
-   "plus15": 0.837,
-   "plus25": 0.609,
-   "plus35": 0.385,
-   "les2marquent": 0.591,
+   "p1": 0.607,
+   "pN": 0.212,
+   "p2": 0.181,
+   "plus15": 0.854,
+   "plus25": 0.647,
+   "plus35": 0.427,
+   "les2marquent": 0.611,
    "scores": [
-    {
-     "score": "1-1",
-     "p": 0.108
-    },
     {
      "score": "2-1",
      "p": 0.098
     },
     {
-     "score": "2-0",
-     "p": 0.093
+     "score": "1-1",
+     "p": 0.096
     },
     {
-     "score": "1-0",
-     "p": 0.074
+     "score": "2-0",
+     "p": 0.087
     },
     {
      "score": "3-1",
-     "p": 0.068
+     "p": 0.072
+    },
+    {
+     "score": "1-0",
+     "p": 0.07
     },
     {
      "score": "3-0",
-     "p": 0.061
+     "p": 0.063
     }
    ],
    "buts_attendus": [
-    2.06,
-    1.1
+    2.2,
+    1.14
    ],
    "source": "marché + modèle",
    "marche_1n2": [
@@ -1685,9 +1737,9 @@
     0.184
    ],
    "modele_1n2": [
-    0.502,
-    0.283,
-    0.215
+    0.629,
+    0.201,
+    0.169
    ]
   },
   {
@@ -1699,42 +1751,42 @@
    "heure": "20:30",
    "domicile": "Man City",
    "exterieur": "Leeds",
-   "p1": 0.599,
-   "pN": 0.222,
-   "p2": 0.179,
-   "plus15": 0.83,
-   "plus25": 0.598,
-   "plus35": 0.374,
-   "les2marquent": 0.573,
+   "p1": 0.576,
+   "pN": 0.23,
+   "p2": 0.193,
+   "plus15": 0.816,
+   "plus25": 0.585,
+   "plus35": 0.361,
+   "les2marquent": 0.572,
    "scores": [
     {
      "score": "1-1",
-     "p": 0.106
-    },
-    {
-     "score": "2-0",
-     "p": 0.099
+     "p": 0.109
     },
     {
      "score": "2-1",
-     "p": 0.098
+     "p": 0.099
+    },
+    {
+     "score": "2-0",
+     "p": 0.094
     },
     {
      "score": "1-0",
-     "p": 0.079
+     "p": 0.086
     },
     {
      "score": "3-1",
-     "p": 0.068
+     "p": 0.065
     },
     {
      "score": "3-0",
-     "p": 0.065
+     "p": 0.061
     }
    ],
    "buts_attendus": [
-    2.08,
-    1.05
+    1.98,
+    1.07
    ],
    "source": "marché + modèle",
    "marche_1n2": [
@@ -1743,241 +1795,9 @@
     0.198
    ],
    "modele_1n2": [
-    0.691,
-    0.205,
-    0.104
-   ]
-  },
-  {
-   "id": "SC0-20261202-Rangers-Dundee_United",
-   "championnat": "SC0",
-   "championnat_nom": "Écosse Premiership",
-   "pays": "Écosse",
-   "date": "2026-12-02",
-   "heure": "20:45",
-   "domicile": "Rangers",
-   "exterieur": "Dundee United",
-   "p1": 0.759,
-   "pN": 0.143,
-   "p2": 0.098,
-   "plus15": 0.902,
-   "plus25": 0.74,
-   "plus35": 0.537,
-   "les2marquent": 0.592,
-   "scores": [
-    {
-     "score": "2-0",
-     "p": 0.089
-    },
-    {
-     "score": "2-1",
-     "p": 0.085
-    },
-    {
-     "score": "3-0",
-     "p": 0.084
-    },
-    {
-     "score": "3-1",
-     "p": 0.082
-    },
-    {
-     "score": "1-1",
-     "p": 0.063
-    },
-    {
-     "score": "4-0",
-     "p": 0.061
-    }
-   ],
-   "buts_attendus": [
-    2.89,
-    0.98
-   ],
-   "source": "marché + modèle",
-   "marche_1n2": [
-    0.759,
-    0.141,
-    0.1
-   ],
-   "modele_1n2": [
-    0.76,
-    0.151,
-    0.089
-   ]
-  },
-  {
-   "id": "SC0-20261202-Dundee-Celtic",
-   "championnat": "SC0",
-   "championnat_nom": "Écosse Premiership",
-   "pays": "Écosse",
-   "date": "2026-12-02",
-   "heure": "20:45",
-   "domicile": "Dundee",
-   "exterieur": "Celtic",
-   "p1": 0.131,
-   "pN": 0.185,
-   "p2": 0.684,
-   "plus15": 0.85,
-   "plus25": 0.643,
-   "plus35": 0.421,
-   "les2marquent": 0.559,
-   "scores": [
-    {
-     "score": "0-2",
-     "p": 0.103
-    },
-    {
-     "score": "1-2",
-     "p": 0.096
-    },
-    {
-     "score": "1-1",
-     "p": 0.087
-    },
-    {
-     "score": "0-3",
-     "p": 0.08
-    },
-    {
-     "score": "0-1",
-     "p": 0.079
-    },
-    {
-     "score": "1-3",
-     "p": 0.076
-    }
-   ],
-   "buts_attendus": [
-    0.95,
-    2.37
-   ],
-   "source": "marché + modèle",
-   "marche_1n2": [
-    0.117,
-    0.172,
-    0.711
-   ],
-   "modele_1n2": [
-    0.187,
-    0.238,
-    0.575
-   ]
-  },
-  {
-   "id": "SC0-20261202-Falkirk-Motherwell",
-   "championnat": "SC0",
-   "championnat_nom": "Écosse Premiership",
-   "pays": "Écosse",
-   "date": "2026-12-02",
-   "heure": "20:45",
-   "domicile": "Falkirk",
-   "exterieur": "Motherwell",
-   "p1": 0.379,
-   "pN": 0.264,
-   "p2": 0.357,
-   "plus15": 0.8,
-   "plus25": 0.56,
-   "plus35": 0.336,
-   "les2marquent": 0.599,
-   "scores": [
-    {
-     "score": "1-1",
-     "p": 0.124
-    },
-    {
-     "score": "2-1",
-     "p": 0.085
-    },
-    {
-     "score": "1-2",
-     "p": 0.083
-    },
-    {
-     "score": "1-0",
-     "p": 0.07
-    },
-    {
-     "score": "0-1",
-     "p": 0.067
-    },
-    {
-     "score": "0-0",
-     "p": 0.063
-    }
-   ],
-   "buts_attendus": [
-    1.49,
-    1.44
-   ],
-   "source": "marché + modèle",
-   "marche_1n2": [
-    0.407,
-    0.26,
-    0.333
-   ],
-   "modele_1n2": [
-    0.265,
-    0.28,
-    0.455
-   ]
-  },
-  {
-   "id": "SC0-20261202-Hearts-Aberdeen",
-   "championnat": "SC0",
-   "championnat_nom": "Écosse Premiership",
-   "pays": "Écosse",
-   "date": "2026-12-02",
-   "heure": "20:45",
-   "domicile": "Hearts",
-   "exterieur": "Aberdeen",
-   "p1": 0.619,
-   "pN": 0.213,
-   "p2": 0.167,
-   "plus15": 0.815,
-   "plus25": 0.585,
-   "plus35": 0.36,
-   "les2marquent": 0.548,
-   "scores": [
-    {
-     "score": "2-0",
-     "p": 0.104
-    },
-    {
-     "score": "1-1",
-     "p": 0.102
-    },
-    {
-     "score": "2-1",
-     "p": 0.099
-    },
-    {
-     "score": "1-0",
-     "p": 0.091
-    },
-    {
-     "score": "3-0",
-     "p": 0.07
-    },
-    {
-     "score": "3-1",
-     "p": 0.068
-    }
-   ],
-   "buts_attendus": [
-    2.07,
-    0.98
-   ],
-   "source": "marché + modèle",
-   "marche_1n2": [
-    0.597,
-    0.216,
-    0.187
-   ],
-   "modele_1n2": [
-    0.709,
-    0.205,
-    0.086
+    0.579,
+    0.245,
+    0.176
    ]
   },
   {
@@ -1989,17 +1809,17 @@
    "heure": "20:45",
    "domicile": "Kilmarnock",
    "exterieur": "Hibernian",
-   "p1": 0.284,
-   "pN": 0.259,
-   "p2": 0.457,
-   "plus15": 0.813,
-   "plus25": 0.579,
-   "plus35": 0.355,
-   "les2marquent": 0.608,
+   "p1": 0.291,
+   "pN": 0.255,
+   "p2": 0.454,
+   "plus15": 0.808,
+   "plus25": 0.584,
+   "plus35": 0.361,
+   "les2marquent": 0.609,
    "scores": [
     {
      "score": "1-1",
-     "p": 0.12
+     "p": 0.116
     },
     {
      "score": "1-2",
@@ -2007,7 +1827,7 @@
     },
     {
      "score": "0-1",
-     "p": 0.073
+     "p": 0.079
     },
     {
      "score": "2-1",
@@ -2015,16 +1835,16 @@
     },
     {
      "score": "0-2",
-     "p": 0.071
+     "p": 0.067
     },
     {
      "score": "2-2",
-     "p": 0.061
+     "p": 0.067
     }
    ],
    "buts_attendus": [
-    1.31,
-    1.7
+    1.32,
+    1.69
    ],
    "source": "marché + modèle",
    "marche_1n2": [
@@ -2033,9 +1853,241 @@
     0.451
    ],
    "modele_1n2": [
-    0.264,
-    0.259,
-    0.477
+    0.296,
+    0.239,
+    0.466
+   ]
+  },
+  {
+   "id": "SC0-20261202-Hearts-Aberdeen",
+   "championnat": "SC0",
+   "championnat_nom": "Écosse Premiership",
+   "pays": "Écosse",
+   "date": "2026-12-02",
+   "heure": "20:45",
+   "domicile": "Hearts",
+   "exterieur": "Aberdeen",
+   "p1": 0.614,
+   "pN": 0.209,
+   "p2": 0.177,
+   "plus15": 0.825,
+   "plus25": 0.612,
+   "plus35": 0.389,
+   "les2marquent": 0.574,
+   "scores": [
+    {
+     "score": "2-1",
+     "p": 0.099
+    },
+    {
+     "score": "1-1",
+     "p": 0.097
+    },
+    {
+     "score": "2-0",
+     "p": 0.094
+    },
+    {
+     "score": "1-0",
+     "p": 0.088
+    },
+    {
+     "score": "3-1",
+     "p": 0.07
+    },
+    {
+     "score": "3-0",
+     "p": 0.066
+    }
+   ],
+   "buts_attendus": [
+    2.11,
+    1.05
+   ],
+   "source": "marché + modèle",
+   "marche_1n2": [
+    0.597,
+    0.216,
+    0.187
+   ],
+   "modele_1n2": [
+    0.681,
+    0.185,
+    0.134
+   ]
+  },
+  {
+   "id": "SC0-20261202-Rangers-Dundee_United",
+   "championnat": "SC0",
+   "championnat_nom": "Écosse Premiership",
+   "pays": "Écosse",
+   "date": "2026-12-02",
+   "heure": "20:45",
+   "domicile": "Rangers",
+   "exterieur": "Dundee United",
+   "p1": 0.747,
+   "pN": 0.147,
+   "p2": 0.106,
+   "plus15": 0.892,
+   "plus25": 0.729,
+   "plus35": 0.524,
+   "les2marquent": 0.593,
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.088
+    },
+    {
+     "score": "2-1",
+     "p": 0.088
+    },
+    {
+     "score": "3-0",
+     "p": 0.082
+    },
+    {
+     "score": "3-1",
+     "p": 0.082
+    },
+    {
+     "score": "1-1",
+     "p": 0.064
+    },
+    {
+     "score": "1-0",
+     "p": 0.062
+    }
+   ],
+   "buts_attendus": [
+    2.79,
+    0.99
+   ],
+   "source": "marché + modèle",
+   "marche_1n2": [
+    0.759,
+    0.141,
+    0.1
+   ],
+   "modele_1n2": [
+    0.697,
+    0.173,
+    0.13
+   ]
+  },
+  {
+   "id": "SC0-20261202-Dundee-Celtic",
+   "championnat": "SC0",
+   "championnat_nom": "Écosse Premiership",
+   "pays": "Écosse",
+   "date": "2026-12-02",
+   "heure": "20:45",
+   "domicile": "Dundee",
+   "exterieur": "Celtic",
+   "p1": 0.126,
+   "pN": 0.178,
+   "p2": 0.696,
+   "plus15": 0.846,
+   "plus25": 0.647,
+   "plus35": 0.427,
+   "les2marquent": 0.554,
+   "scores": [
+    {
+     "score": "0-2",
+     "p": 0.102
+    },
+    {
+     "score": "1-2",
+     "p": 0.096
+    },
+    {
+     "score": "0-1",
+     "p": 0.084
+    },
+    {
+     "score": "0-3",
+     "p": 0.082
+    },
+    {
+     "score": "1-1",
+     "p": 0.082
+    },
+    {
+     "score": "1-3",
+     "p": 0.077
+    }
+   ],
+   "buts_attendus": [
+    0.93,
+    2.4
+   ],
+   "source": "marché + modèle",
+   "marche_1n2": [
+    0.117,
+    0.172,
+    0.711
+   ],
+   "modele_1n2": [
+    0.16,
+    0.203,
+    0.637
+   ]
+  },
+  {
+   "id": "SC0-20261202-Falkirk-Motherwell",
+   "championnat": "SC0",
+   "championnat_nom": "Écosse Premiership",
+   "pays": "Écosse",
+   "date": "2026-12-02",
+   "heure": "20:45",
+   "domicile": "Falkirk",
+   "exterieur": "Motherwell",
+   "p1": 0.398,
+   "pN": 0.262,
+   "p2": 0.34,
+   "plus15": 0.789,
+   "plus25": 0.556,
+   "plus35": 0.333,
+   "les2marquent": 0.593,
+   "scores": [
+    {
+     "score": "1-1",
+     "p": 0.121
+    },
+    {
+     "score": "2-1",
+     "p": 0.087
+    },
+    {
+     "score": "1-2",
+     "p": 0.08
+    },
+    {
+     "score": "1-0",
+     "p": 0.08
+    },
+    {
+     "score": "0-1",
+     "p": 0.072
+    },
+    {
+     "score": "2-2",
+     "p": 0.065
+    }
+   ],
+   "buts_attendus": [
+    1.51,
+    1.38
+   ],
+   "source": "marché + modèle",
+   "marche_1n2": [
+    0.407,
+    0.26,
+    0.333
+   ],
+   "modele_1n2": [
+    0.36,
+    0.271,
+    0.369
    ]
   },
   {
@@ -2047,50 +2099,54 @@
    "heure": "20:45",
    "domicile": "St Johnstone",
    "exterieur": "St Mirren",
-   "p1": 0.475,
-   "pN": 0.253,
-   "p2": 0.272,
-   "plus15": 0.81,
-   "plus25": 0.575,
-   "plus35": 0.351,
-   "les2marquent": 0.598,
+   "p1": 0.501,
+   "pN": 0.247,
+   "p2": 0.252,
+   "plus15": 0.795,
+   "plus25": 0.565,
+   "plus35": 0.341,
+   "les2marquent": 0.581,
    "scores": [
     {
      "score": "1-1",
-     "p": 0.118
+     "p": 0.115
     },
     {
      "score": "2-1",
-     "p": 0.095
+     "p": 0.097
     },
     {
      "score": "1-0",
-     "p": 0.077
+     "p": 0.09
     },
     {
      "score": "2-0",
-     "p": 0.076
+     "p": 0.079
     },
     {
      "score": "1-2",
-     "p": 0.069
+     "p": 0.065
     },
     {
-     "score": "0-0",
+     "score": "2-2",
      "p": 0.06
     }
    ],
    "buts_attendus": [
-    1.73,
-    1.26
+    1.75,
+    1.19
    ],
-   "source": "marché seul",
+   "source": "marché + modèle",
    "marche_1n2": [
     0.475,
     0.253,
     0.272
    ],
-   "modele_1n2": null
+   "modele_1n2": [
+    0.603,
+    0.223,
+    0.173
+   ]
   },
   {
    "id": "E0-20261202-Brentford-Arsenal",
@@ -2101,42 +2157,42 @@
    "heure": "21:15",
    "domicile": "Brentford",
    "exterieur": "Arsenal",
-   "p1": 0.237,
-   "pN": 0.267,
-   "p2": 0.496,
-   "plus15": 0.776,
-   "plus25": 0.515,
-   "plus35": 0.293,
-   "les2marquent": 0.546,
+   "p1": 0.252,
+   "pN": 0.269,
+   "p2": 0.479,
+   "plus15": 0.756,
+   "plus25": 0.509,
+   "plus35": 0.277,
+   "les2marquent": 0.535,
    "scores": [
     {
      "score": "1-1",
-     "p": 0.129
+     "p": 0.124
     },
     {
      "score": "1-2",
-     "p": 0.095
-    },
-    {
-     "score": "0-2",
-     "p": 0.092
+     "p": 0.096
     },
     {
      "score": "0-1",
-     "p": 0.091
+     "p": 0.096
+    },
+    {
+     "score": "0-2",
+     "p": 0.084
     },
     {
      "score": "0-0",
-     "p": 0.079
+     "p": 0.083
     },
     {
      "score": "2-1",
-     "p": 0.064
+     "p": 0.07
     }
    ],
    "buts_attendus": [
-    1.08,
-    1.67
+    1.0,
+    1.58
    ],
    "source": "marché + modèle",
    "marche_1n2": [
@@ -2145,9 +2201,9 @@
     0.49
    ],
    "modele_1n2": [
-    0.188,
-    0.29,
-    0.522
+    0.266,
+    0.3,
+    0.434
    ]
   },
   {
@@ -2159,42 +2215,42 @@
    "heure": "21:15",
    "domicile": "Bournemouth",
    "exterieur": "Brighton",
-   "p1": 0.434,
-   "pN": 0.27,
-   "p2": 0.295,
-   "plus15": 0.801,
+   "p1": 0.424,
+   "pN": 0.268,
+   "p2": 0.308,
+   "plus15": 0.794,
    "plus25": 0.55,
-   "plus35": 0.325,
+   "plus35": 0.327,
    "les2marquent": 0.59,
    "scores": [
     {
      "score": "1-1",
-     "p": 0.129
+     "p": 0.126
     },
     {
      "score": "2-1",
-     "p": 0.092
-    },
-    {
-     "score": "1-2",
-     "p": 0.074
-    },
-    {
-     "score": "2-0",
-     "p": 0.074
+     "p": 0.091
     },
     {
      "score": "1-0",
-     "p": 0.073
+     "p": 0.077
+    },
+    {
+     "score": "1-2",
+     "p": 0.076
+    },
+    {
+     "score": "2-0",
+     "p": 0.069
     },
     {
      "score": "0-0",
-     "p": 0.071
+     "p": 0.067
     }
    ],
    "buts_attendus": [
-    1.61,
-    1.29
+    1.57,
+    1.31
    ],
    "source": "marché + modèle",
    "marche_1n2": [
@@ -2203,9 +2259,9 @@
     0.297
    ],
    "modele_1n2": [
-    0.418,
-    0.294,
-    0.288
+    0.369,
+    0.281,
+    0.35
    ]
   },
   {
@@ -2217,42 +2273,42 @@
    "heure": "21:15",
    "domicile": "Aston Villa",
    "exterieur": "Everton",
-   "p1": 0.479,
-   "pN": 0.264,
-   "p2": 0.257,
-   "plus15": 0.796,
-   "plus25": 0.544,
-   "plus35": 0.32,
-   "les2marquent": 0.575,
+   "p1": 0.48,
+   "pN": 0.261,
+   "p2": 0.258,
+   "plus15": 0.787,
+   "plus25": 0.541,
+   "plus35": 0.318,
+   "les2marquent": 0.571,
    "scores": [
     {
      "score": "1-1",
-     "p": 0.127
+     "p": 0.124
     },
     {
      "score": "2-1",
      "p": 0.095
     },
     {
-     "score": "2-0",
-     "p": 0.084
+     "score": "1-0",
+     "p": 0.087
     },
     {
-     "score": "1-0",
-     "p": 0.08
+     "score": "2-0",
+     "p": 0.082
     },
     {
      "score": "0-0",
-     "p": 0.072
+     "p": 0.068
     },
     {
      "score": "1-2",
-     "p": 0.068
+     "p": 0.067
     }
    ],
    "buts_attendus": [
-    1.69,
-    1.18
+    1.67,
+    1.17
    ],
    "source": "marché + modèle",
    "marche_1n2": [
@@ -2261,9 +2317,9 @@
     0.261
    ],
    "modele_1n2": [
-    0.469,
-    0.29,
-    0.241
+    0.478,
+    0.277,
+    0.245
    ]
   },
   {
@@ -2275,42 +2331,42 @@
    "heure": "21:15",
    "domicile": "Newcastle",
    "exterieur": "Man United",
-   "p1": 0.395,
-   "pN": 0.251,
-   "p2": 0.355,
-   "plus15": 0.856,
-   "plus25": 0.639,
-   "plus35": 0.418,
+   "p1": 0.422,
+   "pN": 0.246,
+   "p2": 0.332,
+   "plus15": 0.853,
+   "plus25": 0.645,
+   "plus35": 0.425,
    "les2marquent": 0.663,
    "scores": [
     {
      "score": "1-1",
-     "p": 0.113
+     "p": 0.108
     },
     {
      "score": "2-1",
-     "p": 0.085
+     "p": 0.088
     },
     {
      "score": "1-2",
-     "p": 0.081
+     "p": 0.077
     },
     {
      "score": "2-2",
-     "p": 0.064
+     "p": 0.068
     },
     {
      "score": "2-0",
-     "p": 0.055
+     "p": 0.056
     },
     {
-     "score": "0-0",
-     "p": 0.051
+     "score": "1-0",
+     "p": 0.054
     }
    ],
    "buts_attendus": [
-    1.71,
-    1.61
+    1.77,
+    1.56
    ],
    "source": "marché + modèle",
    "marche_1n2": [
@@ -2319,9 +2375,9 @@
     0.338
    ],
    "modele_1n2": [
-    0.315,
-    0.266,
-    0.419
+    0.448,
+    0.244,
+    0.308
    ]
   },
   {
@@ -2333,17 +2389,17 @@
    "heure": "21:30",
    "domicile": "Barcelona",
    "exterieur": "Ath Madrid",
-   "p1": 0.686,
-   "pN": 0.17,
-   "p2": 0.144,
-   "plus15": 0.893,
-   "plus25": 0.731,
-   "plus35": 0.526,
-   "les2marquent": 0.64,
+   "p1": 0.68,
+   "pN": 0.172,
+   "p2": 0.148,
+   "plus15": 0.903,
+   "plus25": 0.742,
+   "plus35": 0.541,
+   "les2marquent": 0.655,
    "scores": [
     {
      "score": "2-1",
-     "p": 0.091
+     "p": 0.089
     },
     {
      "score": "3-1",
@@ -2351,24 +2407,24 @@
     },
     {
      "score": "2-0",
-     "p": 0.077
+     "p": 0.074
     },
     {
      "score": "1-1",
-     "p": 0.07
+     "p": 0.071
     },
     {
      "score": "3-0",
-     "p": 0.068
+     "p": 0.066
     },
     {
-     "score": "1-0",
-     "p": 0.059
+     "score": "2-2",
+     "p": 0.053
     }
    ],
    "buts_attendus": [
-    2.63,
-    1.16
+    2.67,
+    1.21
    ],
    "source": "marché + modèle",
    "marche_1n2": [
@@ -2377,9 +2433,9 @@
     0.15
    ],
    "modele_1n2": [
-    0.717,
-    0.162,
-    0.121
+    0.69,
+    0.172,
+    0.139
    ]
   },
   {
@@ -2391,17 +2447,21 @@
    "heure": "21:00",
    "domicile": "Tottenham",
    "exterieur": "Fulham",
-   "p1": 0.51,
-   "pN": 0.26,
-   "p2": 0.23,
-   "plus15": 0.779,
-   "plus25": 0.52,
-   "plus35": 0.297,
-   "les2marquent": 0.545,
+   "p1": 0.519,
+   "pN": 0.261,
+   "p2": 0.22,
+   "plus15": 0.76,
+   "plus25": 0.503,
+   "plus35": 0.283,
+   "les2marquent": 0.527,
    "scores": [
     {
      "score": "1-1",
-     "p": 0.126
+     "p": 0.125
+    },
+    {
+     "score": "1-0",
+     "p": 0.104
     },
     {
      "score": "2-1",
@@ -2409,24 +2469,20 @@
     },
     {
      "score": "2-0",
-     "p": 0.095
-    },
-    {
-     "score": "1-0",
-     "p": 0.092
+     "p": 0.096
     },
     {
      "score": "0-0",
-     "p": 0.077
+     "p": 0.078
     },
     {
      "score": "1-2",
-     "p": 0.062
+     "p": 0.059
     }
    ],
    "buts_attendus": [
-    1.71,
-    1.07
+    1.68,
+    1.02
    ],
    "source": "marché + modèle",
    "marche_1n2": [
@@ -2435,9 +2491,9 @@
     0.208
    ],
    "modele_1n2": [
-    0.366,
-    0.315,
-    0.318
+    0.409,
+    0.319,
+    0.272
    ]
   }
  ]
