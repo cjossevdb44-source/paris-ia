@@ -1,1167 +1,7 @@
 {
- "mise_a_jour": "2026-12-04T23:57:56+00:00",
+ "mise_a_jour": "2026-12-05T15:35:14+00:00",
  "poids_marche": 0.8,
  "matchs": [
-  {
-   "id": "T1-20261204-Galatasaray-Rizespor",
-   "championnat": "T1",
-   "championnat_nom": "Turquie Süper Lig",
-   "pays": "Turquie",
-   "date": "2026-12-04",
-   "heure": "18:00",
-   "domicile": "Galatasaray",
-   "exterieur": "Rizespor",
-   "p1": 0.667,
-   "pN": 0.187,
-   "p2": 0.146,
-   "plus15": 0.872,
-   "plus25": 0.682,
-   "plus35": 0.466,
-   "les2marquent": 0.607,
-   "scores": [
-    {
-     "score": "2-1",
-     "p": 0.095
-    },
-    {
-     "score": "2-0",
-     "p": 0.089
-    },
-    {
-     "score": "1-1",
-     "p": 0.084
-    },
-    {
-     "score": "3-1",
-     "p": 0.077
-    },
-    {
-     "score": "3-0",
-     "p": 0.072
-    },
-    {
-     "score": "1-0",
-     "p": 0.067
-    }
-   ],
-   "buts_attendus": [
-    2.44,
-    1.08
-   ],
-   "source": "marché + modèle",
-   "marche_1n2": [
-    0.652,
-    0.193,
-    0.155
-   ],
-   "modele_1n2": [
-    0.728,
-    0.165,
-    0.108
-   ]
-  },
-  {
-   "id": "D2-20261204-Cottbus-Osnabruck",
-   "championnat": "D2",
-   "championnat_nom": "Allemagne 2. Bundesliga",
-   "pays": "Allemagne",
-   "date": "2026-12-04",
-   "heure": "18:30",
-   "domicile": "Cottbus",
-   "exterieur": "Osnabruck",
-   "p1": 0.395,
-   "pN": 0.263,
-   "p2": 0.342,
-   "plus15": 0.804,
-   "plus25": 0.57,
-   "plus35": 0.347,
-   "les2marquent": 0.607,
-   "scores": [
-    {
-     "score": "1-1",
-     "p": 0.122
-    },
-    {
-     "score": "2-1",
-     "p": 0.087
-    },
-    {
-     "score": "1-2",
-     "p": 0.08
-    },
-    {
-     "score": "1-0",
-     "p": 0.071
-    },
-    {
-     "score": "0-1",
-     "p": 0.065
-    },
-    {
-     "score": "2-2",
-     "p": 0.064
-    }
-   ],
-   "buts_attendus": [
-    1.54,
-    1.42
-   ],
-   "source": "marché + modèle",
-   "marche_1n2": [
-    0.375,
-    0.262,
-    0.363
-   ],
-   "modele_1n2": [
-    0.475,
-    0.268,
-    0.257
-   ]
-  },
-  {
-   "id": "D2-20261204-Bielefeld-Dresden",
-   "championnat": "D2",
-   "championnat_nom": "Allemagne 2. Bundesliga",
-   "pays": "Allemagne",
-   "date": "2026-12-04",
-   "heure": "18:30",
-   "domicile": "Bielefeld",
-   "exterieur": "Dresden",
-   "p1": 0.509,
-   "pN": 0.248,
-   "p2": 0.243,
-   "plus15": 0.804,
-   "plus25": 0.571,
-   "plus35": 0.347,
-   "les2marquent": 0.585,
-   "scores": [
-    {
-     "score": "1-1",
-     "p": 0.116
-    },
-    {
-     "score": "2-1",
-     "p": 0.097
-    },
-    {
-     "score": "1-0",
-     "p": 0.085
-    },
-    {
-     "score": "2-0",
-     "p": 0.082
-    },
-    {
-     "score": "1-2",
-     "p": 0.064
-    },
-    {
-     "score": "0-0",
-     "p": 0.058
-    }
-   ],
-   "buts_attendus": [
-    1.79,
-    1.18
-   ],
-   "source": "marché + modèle",
-   "marche_1n2": [
-    0.51,
-    0.252,
-    0.238
-   ],
-   "modele_1n2": [
-    0.502,
-    0.234,
-    0.264
-   ]
-  },
-  {
-   "id": "F2-20261204-Annecy-Laval",
-   "championnat": "F2",
-   "championnat_nom": "France Ligue 2",
-   "pays": "France",
-   "date": "2026-12-04",
-   "heure": "20:00",
-   "domicile": "Annecy",
-   "exterieur": "Laval",
-   "p1": 0.448,
-   "pN": 0.265,
-   "p2": 0.287,
-   "plus15": 0.76,
-   "plus25": 0.519,
-   "plus35": 0.298,
-   "les2marquent": 0.557,
-   "scores": [
-    {
-     "score": "1-1",
-     "p": 0.124
-    },
-    {
-     "score": "1-0",
-     "p": 0.098
-    },
-    {
-     "score": "2-1",
-     "p": 0.092
-    },
-    {
-     "score": "0-1",
-     "p": 0.075
-    },
-    {
-     "score": "2-0",
-     "p": 0.074
-    },
-    {
-     "score": "1-2",
-     "p": 0.07
-    }
-   ],
-   "buts_attendus": [
-    1.54,
-    1.19
-   ],
-   "source": "marché + modèle",
-   "marche_1n2": [
-    0.414,
-    0.276,
-    0.31
-   ],
-   "modele_1n2": [
-    0.585,
-    0.221,
-    0.194
-   ]
-  },
-  {
-   "id": "F2-20261204-Boulogne-Pau_FC",
-   "championnat": "F2",
-   "championnat_nom": "France Ligue 2",
-   "pays": "France",
-   "date": "2026-12-04",
-   "heure": "20:00",
-   "domicile": "Boulogne",
-   "exterieur": "Pau FC",
-   "p1": 0.399,
-   "pN": 0.294,
-   "p2": 0.307,
-   "plus15": 0.678,
-   "plus25": 0.416,
-   "plus35": 0.211,
-   "les2marquent": 0.48,
-   "scores": [
-    {
-     "score": "1-1",
-     "p": 0.136
-    },
-    {
-     "score": "1-0",
-     "p": 0.119
-    },
-    {
-     "score": "0-0",
-     "p": 0.101
-    },
-    {
-     "score": "0-1",
-     "p": 0.101
-    },
-    {
-     "score": "2-1",
-     "p": 0.083
-    },
-    {
-     "score": "2-0",
-     "p": 0.073
-    }
-   ],
-   "buts_attendus": [
-    1.25,
-    1.07
-   ],
-   "source": "marché + modèle",
-   "marche_1n2": [
-    0.407,
-    0.301,
-    0.293
-   ],
-   "modele_1n2": [
-    0.368,
-    0.27,
-    0.362
-   ]
-  },
-  {
-   "id": "F2-20261204-Clermont-Metz",
-   "championnat": "F2",
-   "championnat_nom": "France Ligue 2",
-   "pays": "France",
-   "date": "2026-12-04",
-   "heure": "20:00",
-   "domicile": "Clermont",
-   "exterieur": "Metz",
-   "p1": 0.31,
-   "pN": 0.272,
-   "p2": 0.418,
-   "plus15": 0.768,
-   "plus25": 0.529,
-   "plus35": 0.309,
-   "les2marquent": 0.572,
-   "scores": [
-    {
-     "score": "1-1",
-     "p": 0.126
-    },
-    {
-     "score": "0-1",
-     "p": 0.09
-    },
-    {
-     "score": "1-2",
-     "p": 0.09
-    },
-    {
-     "score": "1-0",
-     "p": 0.076
-    },
-    {
-     "score": "2-1",
-     "p": 0.075
-    },
-    {
-     "score": "0-2",
-     "p": 0.066
-    }
-   ],
-   "buts_attendus": [
-    1.27,
-    1.5
-   ],
-   "source": "marché + modèle",
-   "marche_1n2": [
-    0.303,
-    0.281,
-    0.416
-   ],
-   "modele_1n2": [
-    0.339,
-    0.237,
-    0.424
-   ]
-  },
-  {
-   "id": "F2-20261204-Dijon-Sochaux",
-   "championnat": "F2",
-   "championnat_nom": "France Ligue 2",
-   "pays": "France",
-   "date": "2026-12-04",
-   "heure": "20:00",
-   "domicile": "Dijon",
-   "exterieur": "Sochaux",
-   "p1": 0.516,
-   "pN": 0.253,
-   "p2": 0.231,
-   "plus15": 0.768,
-   "plus25": 0.529,
-   "plus35": 0.308,
-   "les2marquent": 0.547,
-   "scores": [
-    {
-     "score": "1-1",
-     "p": 0.118
-    },
-    {
-     "score": "1-0",
-     "p": 0.104
-    },
-    {
-     "score": "2-1",
-     "p": 0.097
-    },
-    {
-     "score": "2-0",
-     "p": 0.087
-    },
-    {
-     "score": "0-1",
-     "p": 0.064
-    },
-    {
-     "score": "0-0",
-     "p": 0.064
-    }
-   ],
-   "buts_attendus": [
-    1.7,
-    1.07
-   ],
-   "source": "marché + modèle",
-   "marche_1n2": [
-    0.502,
-    0.258,
-    0.24
-   ],
-   "modele_1n2": [
-    0.571,
-    0.233,
-    0.196
-   ]
-  },
-  {
-   "id": "F2-20261204-Grenoble-Guingamp",
-   "championnat": "F2",
-   "championnat_nom": "France Ligue 2",
-   "pays": "France",
-   "date": "2026-12-04",
-   "heure": "20:00",
-   "domicile": "Grenoble",
-   "exterieur": "Guingamp",
-   "p1": 0.289,
-   "pN": 0.279,
-   "p2": 0.432,
-   "plus15": 0.719,
-   "plus25": 0.464,
-   "plus35": 0.25,
-   "les2marquent": 0.515,
-   "scores": [
-    {
-     "score": "1-1",
-     "p": 0.131
-    },
-    {
-     "score": "0-1",
-     "p": 0.111
-    },
-    {
-     "score": "1-2",
-     "p": 0.089
-    },
-    {
-     "score": "1-0",
-     "p": 0.087
-    },
-    {
-     "score": "0-0",
-     "p": 0.084
-    },
-    {
-     "score": "0-2",
-     "p": 0.076
-    }
-   ],
-   "buts_attendus": [
-    1.11,
-    1.4
-   ],
-   "source": "marché + modèle",
-   "marche_1n2": [
-    0.271,
-    0.28,
-    0.449
-   ],
-   "modele_1n2": [
-    0.361,
-    0.275,
-    0.363
-   ]
-  },
-  {
-   "id": "F2-20261204-Montpellier-Nantes",
-   "championnat": "F2",
-   "championnat_nom": "France Ligue 2",
-   "pays": "France",
-   "date": "2026-12-04",
-   "heure": "20:00",
-   "domicile": "Montpellier",
-   "exterieur": "Nantes",
-   "p1": 0.397,
-   "pN": 0.284,
-   "p2": 0.319,
-   "plus15": 0.706,
-   "plus25": 0.449,
-   "plus35": 0.238,
-   "les2marquent": 0.507,
-   "scores": [
-    {
-     "score": "1-1",
-     "p": 0.133
-    },
-    {
-     "score": "1-0",
-     "p": 0.11
-    },
-    {
-     "score": "0-1",
-     "p": 0.096
-    },
-    {
-     "score": "0-0",
-     "p": 0.088
-    },
-    {
-     "score": "2-1",
-     "p": 0.084
-    },
-    {
-     "score": "1-2",
-     "p": 0.074
-    }
-   ],
-   "buts_attendus": [
-    1.3,
-    1.15
-   ],
-   "source": "marché + modèle",
-   "marche_1n2": [
-    0.36,
-    0.288,
-    0.352
-   ],
-   "modele_1n2": [
-    0.543,
-    0.27,
-    0.187
-   ]
-  },
-  {
-   "id": "N1-20261204-Telstar-Groningen",
-   "championnat": "N1",
-   "championnat_nom": "Pays-Bas Eredivisie",
-   "pays": "Pays-Bas",
-   "date": "2026-12-04",
-   "heure": "20:00",
-   "domicile": "Telstar",
-   "exterieur": "Groningen",
-   "p1": 0.315,
-   "pN": 0.25,
-   "p2": 0.435,
-   "plus15": 0.833,
-   "plus25": 0.617,
-   "plus35": 0.395,
-   "les2marquent": 0.639,
-   "scores": [
-    {
-     "score": "1-1",
-     "p": 0.112
-    },
-    {
-     "score": "1-2",
-     "p": 0.09
-    },
-    {
-     "score": "2-1",
-     "p": 0.075
-    },
-    {
-     "score": "2-2",
-     "p": 0.067
-    },
-    {
-     "score": "0-1",
-     "p": 0.065
-    },
-    {
-     "score": "0-2",
-     "p": 0.061
-    }
-   ],
-   "buts_attendus": [
-    1.45,
-    1.73
-   ],
-   "source": "marché + modèle",
-   "marche_1n2": [
-    0.311,
-    0.252,
-    0.437
-   ],
-   "modele_1n2": [
-    0.331,
-    0.239,
-    0.43
-   ]
-  },
-  {
-   "id": "D1-20261204-Bayern_Munich-Paderborn",
-   "championnat": "D1",
-   "championnat_nom": "Allemagne Bundesliga",
-   "pays": "Allemagne",
-   "date": "2026-12-04",
-   "heure": "20:30",
-   "domicile": "Bayern Munich",
-   "exterieur": "Paderborn",
-   "p1": 0.837,
-   "pN": 0.097,
-   "p2": 0.066,
-   "plus15": 0.933,
-   "plus25": 0.813,
-   "plus35": 0.637,
-   "les2marquent": 0.589,
-   "scores": [
-    {
-     "score": "3-0",
-     "p": 0.085
-    },
-    {
-     "score": "3-1",
-     "p": 0.08
-    },
-    {
-     "score": "2-0",
-     "p": 0.075
-    },
-    {
-     "score": "4-0",
-     "p": 0.073
-    },
-    {
-     "score": "2-1",
-     "p": 0.069
-    },
-    {
-     "score": "4-1",
-     "p": 0.069
-    }
-   ],
-   "buts_attendus": [
-    3.45,
-    0.94
-   ],
-   "source": "marché + modèle",
-   "marche_1n2": [
-    0.82,
-    0.105,
-    0.074
-   ],
-   "modele_1n2": [
-    0.904,
-    0.065,
-    0.031
-   ]
-  },
-  {
-   "id": "I2-20261204-Pisa-Sampdoria",
-   "championnat": "I2",
-   "championnat_nom": "Italie Serie B",
-   "pays": "Italie",
-   "date": "2026-12-04",
-   "heure": "20:30",
-   "domicile": "Pisa",
-   "exterieur": "Sampdoria",
-   "p1": 0.511,
-   "pN": 0.266,
-   "p2": 0.222,
-   "plus15": 0.757,
-   "plus25": 0.5,
-   "plus35": 0.28,
-   "les2marquent": 0.528,
-   "scores": [
-    {
-     "score": "1-1",
-     "p": 0.127
-    },
-    {
-     "score": "1-0",
-     "p": 0.104
-    },
-    {
-     "score": "2-1",
-     "p": 0.096
-    },
-    {
-     "score": "2-0",
-     "p": 0.094
-    },
-    {
-     "score": "0-0",
-     "p": 0.079
-    },
-    {
-     "score": "0-1",
-     "p": 0.06
-    }
-   ],
-   "buts_attendus": [
-    1.65,
-    1.02
-   ],
-   "source": "marché + modèle",
-   "marche_1n2": [
-    0.485,
-    0.275,
-    0.239
-   ],
-   "modele_1n2": [
-    0.616,
-    0.23,
-    0.154
-   ]
-  },
-  {
-   "id": "SC1-20261204-Livingston-Raith_Rvs",
-   "championnat": "SC1",
-   "championnat_nom": "Écosse Championship",
-   "pays": "Écosse",
-   "date": "2026-12-04",
-   "heure": "20:30",
-   "domicile": "Livingston",
-   "exterieur": "Raith Rvs",
-   "p1": 0.484,
-   "pN": 0.286,
-   "p2": 0.23,
-   "plus15": 0.729,
-   "plus25": 0.441,
-   "plus35": 0.229,
-   "les2marquent": 0.49,
-   "scores": [
-    {
-     "score": "1-1",
-     "p": 0.139
-    },
-    {
-     "score": "1-0",
-     "p": 0.107
-    },
-    {
-     "score": "2-0",
-     "p": 0.105
-    },
-    {
-     "score": "0-0",
-     "p": 0.103
-    },
-    {
-     "score": "2-1",
-     "p": 0.091
-    },
-    {
-     "score": "1-2",
-     "p": 0.061
-    }
-   ],
-   "buts_attendus": [
-    1.52,
-    0.96
-   ],
-   "source": "marché + modèle",
-   "marche_1n2": [
-    0.483,
-    0.277,
-    0.24
-   ],
-   "modele_1n2": [
-    0.491,
-    0.321,
-    0.189
-   ]
-  },
-  {
-   "id": "EC-20261204-Wealdstone-Woking",
-   "championnat": "EC",
-   "championnat_nom": "Angleterre National League",
-   "pays": "",
-   "date": "2026-12-04",
-   "heure": "20:45",
-   "domicile": "Wealdstone",
-   "exterieur": "Woking",
-   "p1": 0.388,
-   "pN": 0.256,
-   "p2": 0.356,
-   "plus15": 0.802,
-   "plus25": 0.581,
-   "plus35": 0.359,
-   "les2marquent": 0.612,
-   "scores": [
-    {
-     "score": "1-1",
-     "p": 0.116
-    },
-    {
-     "score": "2-1",
-     "p": 0.085
-    },
-    {
-     "score": "1-2",
-     "p": 0.081
-    },
-    {
-     "score": "1-0",
-     "p": 0.076
-    },
-    {
-     "score": "0-1",
-     "p": 0.072
-    },
-    {
-     "score": "2-2",
-     "p": 0.071
-    }
-   ],
-   "buts_attendus": [
-    1.53,
-    1.46
-   ],
-   "source": "marché + modèle",
-   "marche_1n2": [
-    0.398,
-    0.264,
-    0.338
-   ],
-   "modele_1n2": [
-    0.35,
-    0.226,
-    0.424
-   ]
-  },
-  {
-   "id": "F1-20261204-Toulouse-Paris_SG",
-   "championnat": "F1",
-   "championnat_nom": "France Ligue 1",
-   "pays": "France",
-   "date": "2026-12-04",
-   "heure": "20:45",
-   "domicile": "Toulouse",
-   "exterieur": "Paris SG",
-   "p1": 0.161,
-   "pN": 0.196,
-   "p2": 0.643,
-   "plus15": 0.848,
-   "plus25": 0.646,
-   "plus35": 0.426,
-   "les2marquent": 0.589,
-   "scores": [
-    {
-     "score": "1-2",
-     "p": 0.098
-    },
-    {
-     "score": "0-2",
-     "p": 0.092
-    },
-    {
-     "score": "1-1",
-     "p": 0.089
-    },
-    {
-     "score": "0-1",
-     "p": 0.078
-    },
-    {
-     "score": "1-3",
-     "p": 0.074
-    },
-    {
-     "score": "0-3",
-     "p": 0.07
-    }
-   ],
-   "buts_attendus": [
-    1.06,
-    2.27
-   ],
-   "source": "marché + modèle",
-   "marche_1n2": [
-    0.146,
-    0.185,
-    0.669
-   ],
-   "modele_1n2": [
-    0.22,
-    0.241,
-    0.538
-   ]
-  },
-  {
-   "id": "I1-20261204-Bologna-Roma",
-   "championnat": "I1",
-   "championnat_nom": "Italie Serie A",
-   "pays": "Italie",
-   "date": "2026-12-04",
-   "heure": "20:45",
-   "domicile": "Bologna",
-   "exterieur": "Roma",
-   "p1": 0.199,
-   "pN": 0.245,
-   "p2": 0.556,
-   "plus15": 0.758,
-   "plus25": 0.519,
-   "plus35": 0.299,
-   "les2marquent": 0.523,
-   "scores": [
-    {
-     "score": "1-1",
-     "p": 0.115
-    },
-    {
-     "score": "0-1",
-     "p": 0.115
-    },
-    {
-     "score": "1-2",
-     "p": 0.099
-    },
-    {
-     "score": "0-2",
-     "p": 0.096
-    },
-    {
-     "score": "0-0",
-     "p": 0.065
-    },
-    {
-     "score": "1-0",
-     "p": 0.062
-    }
-   ],
-   "buts_attendus": [
-    0.97,
-    1.75
-   ],
-   "source": "marché + modèle",
-   "marche_1n2": [
-    0.207,
-    0.255,
-    0.538
-   ],
-   "modele_1n2": [
-    0.167,
-    0.207,
-    0.626
-   ]
-  },
-  {
-   "id": "SC3-20261204-Dumbarton-Stranraer",
-   "championnat": "SC3",
-   "championnat_nom": "Écosse League Two",
-   "pays": "Écosse",
-   "date": "2026-12-04",
-   "heure": "20:45",
-   "domicile": "Dumbarton",
-   "exterieur": "Stranraer",
-   "p1": 0.25,
-   "pN": 0.249,
-   "p2": 0.501,
-   "plus15": 0.807,
-   "plus25": 0.571,
-   "plus35": 0.347,
-   "les2marquent": 0.588,
-   "scores": [
-    {
-     "score": "1-1",
-     "p": 0.117
-    },
-    {
-     "score": "1-2",
-     "p": 0.096
-    },
-    {
-     "score": "0-1",
-     "p": 0.081
-    },
-    {
-     "score": "0-2",
-     "p": 0.081
-    },
-    {
-     "score": "2-1",
-     "p": 0.065
-    },
-    {
-     "score": "0-0",
-     "p": 0.06
-    }
-   ],
-   "buts_attendus": [
-    1.2,
-    1.78
-   ],
-   "source": "marché + modèle",
-   "marche_1n2": [
-    0.267,
-    0.243,
-    0.489
-   ],
-   "modele_1n2": [
-    0.18,
-    0.274,
-    0.546
-   ]
-  },
-  {
-   "id": "E1-20261204-Sheffield_United-West_Ham",
-   "championnat": "E1",
-   "championnat_nom": "Angleterre Championship",
-   "pays": "Angleterre",
-   "date": "2026-12-04",
-   "heure": "21:00",
-   "domicile": "Sheffield United",
-   "exterieur": "West Ham",
-   "p1": 0.329,
-   "pN": 0.271,
-   "p2": 0.4,
-   "plus15": 0.778,
-   "plus25": 0.535,
-   "plus35": 0.313,
-   "les2marquent": 0.579,
-   "scores": [
-    {
-     "score": "1-1",
-     "p": 0.127
-    },
-    {
-     "score": "1-2",
-     "p": 0.088
-    },
-    {
-     "score": "0-1",
-     "p": 0.082
-    },
-    {
-     "score": "2-1",
-     "p": 0.078
-    },
-    {
-     "score": "1-0",
-     "p": 0.073
-    },
-    {
-     "score": "0-0",
-     "p": 0.067
-    }
-   ],
-   "buts_attendus": [
-    1.32,
-    1.48
-   ],
-   "source": "marché + modèle",
-   "marche_1n2": [
-    0.319,
-    0.282,
-    0.399
-   ],
-   "modele_1n2": [
-    0.37,
-    0.228,
-    0.402
-   ]
-  },
-  {
-   "id": "SP1-20261204-Alaves-Espanol",
-   "championnat": "SP1",
-   "championnat_nom": "Espagne Liga",
-   "pays": "Espagne",
-   "date": "2026-12-04",
-   "heure": "21:00",
-   "domicile": "Alaves",
-   "exterieur": "Espanol",
-   "p1": 0.482,
-   "pN": 0.281,
-   "p2": 0.237,
-   "plus15": 0.703,
-   "plus25": 0.434,
-   "plus35": 0.224,
-   "les2marquent": 0.48,
-   "scores": [
-    {
-     "score": "1-1",
-     "p": 0.133
-    },
-    {
-     "score": "1-0",
-     "p": 0.123
-    },
-    {
-     "score": "0-0",
-     "p": 0.098
-    },
-    {
-     "score": "2-0",
-     "p": 0.096
-    },
-    {
-     "score": "2-1",
-     "p": 0.091
-    },
-    {
-     "score": "0-1",
-     "p": 0.077
-    }
-   ],
-   "buts_attendus": [
-    1.46,
-    0.95
-   ],
-   "source": "marché + modèle",
-   "marche_1n2": [
-    0.486,
-    0.278,
-    0.236
-   ],
-   "modele_1n2": [
-    0.464,
-    0.292,
-    0.244
-   ]
-  },
-  {
-   "id": "P1-20261204-Sp_Lisbon-Maritimo",
-   "championnat": "P1",
-   "championnat_nom": "Portugal Liga",
-   "pays": "Portugal",
-   "date": "2026-12-04",
-   "heure": "21:15",
-   "domicile": "Sp Lisbon",
-   "exterieur": "Maritimo",
-   "p1": 0.832,
-   "pN": 0.112,
-   "p2": 0.056,
-   "plus15": 0.864,
-   "plus25": 0.682,
-   "plus35": 0.467,
-   "les2marquent": 0.443,
-   "scores": [
-    {
-     "score": "2-0",
-     "p": 0.123
-    },
-    {
-     "score": "3-0",
-     "p": 0.118
-    },
-    {
-     "score": "1-0",
-     "p": 0.088
-    },
-    {
-     "score": "4-0",
-     "p": 0.085
-    },
-    {
-     "score": "2-1",
-     "p": 0.079
-    },
-    {
-     "score": "3-1",
-     "p": 0.075
-    }
-   ],
-   "buts_attendus": [
-    2.88,
-    0.64
-   ],
-   "source": "marché + modèle",
-   "marche_1n2": [
-    0.81,
-    0.126,
-    0.063
-   ],
-   "modele_1n2": [
-    0.917,
-    0.057,
-    0.027
-   ]
-  },
   {
    "id": "T1-20261205-Konyaspor-Gaziantep",
    "championnat": "T1",
@@ -1218,6 +58,64 @@
     0.487,
     0.28,
     0.232
+   ]
+  },
+  {
+   "id": "D2-20261205-Kaiserslautern-Greuther_Furth",
+   "championnat": "D2",
+   "championnat_nom": "Allemagne 2. Bundesliga",
+   "pays": "Allemagne",
+   "date": "2026-12-05",
+   "heure": "13:00",
+   "domicile": "Kaiserslautern",
+   "exterieur": "Greuther Furth",
+   "p1": 0.505,
+   "pN": 0.253,
+   "p2": 0.242,
+   "plus15": 0.789,
+   "plus25": 0.549,
+   "plus35": 0.325,
+   "les2marquent": 0.568,
+   "scores": [
+    {
+     "score": "1-1",
+     "p": 0.119
+    },
+    {
+     "score": "2-1",
+     "p": 0.097
+    },
+    {
+     "score": "1-0",
+     "p": 0.091
+    },
+    {
+     "score": "2-0",
+     "p": 0.084
+    },
+    {
+     "score": "0-0",
+     "p": 0.064
+    },
+    {
+     "score": "1-2",
+     "p": 0.063
+    }
+   ],
+   "buts_attendus": [
+    1.73,
+    1.14
+   ],
+   "source": "marché + modèle",
+   "marche_1n2": [
+    0.486,
+    0.256,
+    0.259
+   ],
+   "modele_1n2": [
+    0.582,
+    0.241,
+    0.177
    ]
   },
   {
@@ -1334,64 +232,6 @@
     0.541,
     0.251,
     0.207
-   ]
-  },
-  {
-   "id": "D2-20261205-Kaiserslautern-Greuther_Furth",
-   "championnat": "D2",
-   "championnat_nom": "Allemagne 2. Bundesliga",
-   "pays": "Allemagne",
-   "date": "2026-12-05",
-   "heure": "13:00",
-   "domicile": "Kaiserslautern",
-   "exterieur": "Greuther Furth",
-   "p1": 0.505,
-   "pN": 0.253,
-   "p2": 0.242,
-   "plus15": 0.789,
-   "plus25": 0.549,
-   "plus35": 0.325,
-   "les2marquent": 0.568,
-   "scores": [
-    {
-     "score": "1-1",
-     "p": 0.119
-    },
-    {
-     "score": "2-1",
-     "p": 0.097
-    },
-    {
-     "score": "1-0",
-     "p": 0.091
-    },
-    {
-     "score": "2-0",
-     "p": 0.084
-    },
-    {
-     "score": "0-0",
-     "p": 0.064
-    },
-    {
-     "score": "1-2",
-     "p": 0.063
-    }
-   ],
-   "buts_attendus": [
-    1.73,
-    1.14
-   ],
-   "source": "marché + modèle",
-   "marche_1n2": [
-    0.486,
-    0.256,
-    0.259
-   ],
-   "modele_1n2": [
-    0.582,
-    0.241,
-    0.177
    ]
   },
   {
@@ -2207,64 +1047,6 @@
    ]
   },
   {
-   "id": "D1-20261205-Union_Berlin-Hamburg",
-   "championnat": "D1",
-   "championnat_nom": "Allemagne Bundesliga",
-   "pays": "Allemagne",
-   "date": "2026-12-05",
-   "heure": "15:30",
-   "domicile": "Union Berlin",
-   "exterieur": "Hamburg",
-   "p1": 0.393,
-   "pN": 0.277,
-   "p2": 0.329,
-   "plus15": 0.757,
-   "plus25": 0.508,
-   "plus35": 0.288,
-   "les2marquent": 0.558,
-   "scores": [
-    {
-     "score": "1-1",
-     "p": 0.13
-    },
-    {
-     "score": "1-0",
-     "p": 0.089
-    },
-    {
-     "score": "2-1",
-     "p": 0.087
-    },
-    {
-     "score": "0-1",
-     "p": 0.08
-    },
-    {
-     "score": "1-2",
-     "p": 0.078
-    },
-    {
-     "score": "0-0",
-     "p": 0.074
-    }
-   ],
-   "buts_attendus": [
-    1.41,
-    1.28
-   ],
-   "source": "marché + modèle",
-   "marche_1n2": [
-    0.387,
-    0.278,
-    0.335
-   ],
-   "modele_1n2": [
-    0.42,
-    0.276,
-    0.304
-   ]
-  },
-  {
    "id": "D1-20261205-Augsburg-FC_Koln",
    "championnat": "D1",
    "championnat_nom": "Allemagne Bundesliga",
@@ -2494,6 +1276,64 @@
     0.592,
     0.197,
     0.211
+   ]
+  },
+  {
+   "id": "D1-20261205-Union_Berlin-Hamburg",
+   "championnat": "D1",
+   "championnat_nom": "Allemagne Bundesliga",
+   "pays": "Allemagne",
+   "date": "2026-12-05",
+   "heure": "15:30",
+   "domicile": "Union Berlin",
+   "exterieur": "Hamburg",
+   "p1": 0.393,
+   "pN": 0.277,
+   "p2": 0.329,
+   "plus15": 0.757,
+   "plus25": 0.508,
+   "plus35": 0.288,
+   "les2marquent": 0.558,
+   "scores": [
+    {
+     "score": "1-1",
+     "p": 0.131
+    },
+    {
+     "score": "1-0",
+     "p": 0.089
+    },
+    {
+     "score": "2-1",
+     "p": 0.087
+    },
+    {
+     "score": "0-1",
+     "p": 0.08
+    },
+    {
+     "score": "1-2",
+     "p": 0.078
+    },
+    {
+     "score": "0-0",
+     "p": 0.074
+    }
+   ],
+   "buts_attendus": [
+    1.41,
+    1.28
+   ],
+   "source": "marché + modèle",
+   "marche_1n2": [
+    0.387,
+    0.278,
+    0.335
+   ],
+   "modele_1n2": [
+    0.42,
+    0.276,
+    0.304
    ]
   },
   {
@@ -2729,6 +1569,64 @@
    ]
   },
   {
+   "id": "E1-20261205-Norwich-Wrexham",
+   "championnat": "E1",
+   "championnat_nom": "Angleterre Championship",
+   "pays": "Angleterre",
+   "date": "2026-12-05",
+   "heure": "16:00",
+   "domicile": "Norwich",
+   "exterieur": "Wrexham",
+   "p1": 0.523,
+   "pN": 0.249,
+   "p2": 0.228,
+   "plus15": 0.778,
+   "plus25": 0.537,
+   "plus35": 0.314,
+   "les2marquent": 0.552,
+   "scores": [
+    {
+     "score": "1-1",
+     "p": 0.118
+    },
+    {
+     "score": "1-0",
+     "p": 0.098
+    },
+    {
+     "score": "2-1",
+     "p": 0.098
+    },
+    {
+     "score": "2-0",
+     "p": 0.09
+    },
+    {
+     "score": "0-0",
+     "p": 0.065
+    },
+    {
+     "score": "1-2",
+     "p": 0.06
+    }
+   ],
+   "buts_attendus": [
+    1.74,
+    1.08
+   ],
+   "source": "marché + modèle",
+   "marche_1n2": [
+    0.531,
+    0.249,
+    0.219
+   ],
+   "modele_1n2": [
+    0.49,
+    0.246,
+    0.264
+   ]
+  },
+  {
    "id": "E1-20261205-Stoke-QPR",
    "championnat": "E1",
    "championnat_nom": "Angleterre Championship",
@@ -2842,64 +1740,6 @@
     0.34,
     0.31,
     0.35
-   ]
-  },
-  {
-   "id": "E1-20261205-Norwich-Wrexham",
-   "championnat": "E1",
-   "championnat_nom": "Angleterre Championship",
-   "pays": "Angleterre",
-   "date": "2026-12-05",
-   "heure": "16:00",
-   "domicile": "Norwich",
-   "exterieur": "Wrexham",
-   "p1": 0.523,
-   "pN": 0.249,
-   "p2": 0.228,
-   "plus15": 0.778,
-   "plus25": 0.537,
-   "plus35": 0.314,
-   "les2marquent": 0.552,
-   "scores": [
-    {
-     "score": "1-1",
-     "p": 0.118
-    },
-    {
-     "score": "1-0",
-     "p": 0.098
-    },
-    {
-     "score": "2-1",
-     "p": 0.098
-    },
-    {
-     "score": "2-0",
-     "p": 0.09
-    },
-    {
-     "score": "0-0",
-     "p": 0.065
-    },
-    {
-     "score": "1-2",
-     "p": 0.06
-    }
-   ],
-   "buts_attendus": [
-    1.74,
-    1.08
-   ],
-   "source": "marché + modèle",
-   "marche_1n2": [
-    0.531,
-    0.249,
-    0.219
-   ],
-   "modele_1n2": [
-    0.49,
-    0.246,
-    0.264
    ]
   },
   {
@@ -4390,7 +3230,7 @@
      "p": 0.065
     },
     {
-     "score": "0-2",
+     "score": "0-0",
      "p": 0.064
     }
    ],
@@ -5629,64 +4469,6 @@
    ]
   },
   {
-   "id": "F1-20261205-Lens-Le_Havre",
-   "championnat": "F1",
-   "championnat_nom": "France Ligue 1",
-   "pays": "France",
-   "date": "2026-12-05",
-   "heure": "20:45",
-   "domicile": "Lens",
-   "exterieur": "Le Havre",
-   "p1": 0.718,
-   "pN": 0.17,
-   "p2": 0.111,
-   "plus15": 0.847,
-   "plus25": 0.645,
-   "plus35": 0.425,
-   "les2marquent": 0.534,
-   "scores": [
-    {
-     "score": "2-0",
-     "p": 0.108
-    },
-    {
-     "score": "2-1",
-     "p": 0.094
-    },
-    {
-     "score": "3-0",
-     "p": 0.089
-    },
-    {
-     "score": "1-0",
-     "p": 0.086
-    },
-    {
-     "score": "1-1",
-     "p": 0.08
-    },
-    {
-     "score": "3-1",
-     "p": 0.077
-    }
-   ],
-   "buts_attendus": [
-    2.45,
-    0.87
-   ],
-   "source": "marché + modèle",
-   "marche_1n2": [
-    0.713,
-    0.172,
-    0.115
-   ],
-   "modele_1n2": [
-    0.74,
-    0.164,
-    0.096
-   ]
-  },
-  {
    "id": "F1-20261205-Monaco-Angers",
    "championnat": "F1",
    "championnat_nom": "France Ligue 1",
@@ -5800,6 +4582,64 @@
     0.558,
     0.226,
     0.216
+   ]
+  },
+  {
+   "id": "F1-20261205-Lens-Le_Havre",
+   "championnat": "F1",
+   "championnat_nom": "France Ligue 1",
+   "pays": "France",
+   "date": "2026-12-05",
+   "heure": "20:45",
+   "domicile": "Lens",
+   "exterieur": "Le Havre",
+   "p1": 0.718,
+   "pN": 0.17,
+   "p2": 0.111,
+   "plus15": 0.847,
+   "plus25": 0.645,
+   "plus35": 0.425,
+   "les2marquent": 0.534,
+   "scores": [
+    {
+     "score": "2-0",
+     "p": 0.108
+    },
+    {
+     "score": "2-1",
+     "p": 0.094
+    },
+    {
+     "score": "3-0",
+     "p": 0.089
+    },
+    {
+     "score": "1-0",
+     "p": 0.086
+    },
+    {
+     "score": "1-1",
+     "p": 0.08
+    },
+    {
+     "score": "3-1",
+     "p": 0.077
+    }
+   ],
+   "buts_attendus": [
+    2.45,
+    0.87
+   ],
+   "source": "marché + modèle",
+   "marche_1n2": [
+    0.713,
+    0.172,
+    0.115
+   ],
+   "modele_1n2": [
+    0.74,
+    0.164,
+    0.096
    ]
   },
   {
@@ -8697,7 +7537,7 @@
     0.276
    ],
    "modele_1n2": [
-    0.665,
+    0.664,
     0.183,
     0.152
    ]
