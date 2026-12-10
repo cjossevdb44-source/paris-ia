@@ -147,6 +147,7 @@ def league_probas(league, seasons, fixtures, args, prepared=None):
         rows.append({"league": league, "date": m.Date, "heure": m.get("Time", ""),
                      "dom": m.HomeTeam, "ext": m.AwayTeam, "source": source,
                      "xg_dom": lam, "xg_ext": mu, **mk,
+                     "grille": grid[:7, :7],
                      "modele_1n2": (model_mk["p1"], model_mk["pN"], model_mk["p2"]) if p else None,
                      "marche_1n2": tuple(mk_1n2) if mk_1n2 is not None else None})
     return rows

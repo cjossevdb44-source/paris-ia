@@ -88,6 +88,8 @@ def main():
                 "les2marquent": r3(r["btts"]),
                 "scores": [{"score": f"{i}-{j}", "p": r3(p)} for (i, j), p in r["scores"]],
                 "buts_attendus": [round(float(r["xg_dom"]), 2), round(float(r["xg_ext"]), 2)],
+                # probabilité de chaque score : grille[buts domicile][buts extérieur], de 0 à 6 buts
+                "grille": [[round(float(v), 4) for v in ligne] for ligne in r["grille"]],
                 "source": r["source"],
                 "marche_1n2": [r3(v) for v in r["marche_1n2"]] if r["marche_1n2"] else None,
                 "modele_1n2": [r3(v) for v in r["modele_1n2"]] if r["modele_1n2"] else None,
