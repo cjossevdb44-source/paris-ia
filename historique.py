@@ -17,11 +17,13 @@ def _coup_envoi(m):
     return pd.Timestamp(f"{m['date']} {heure}").tz_localize("Europe/Paris")
 
 
-def mettre_a_jour(path, matchs, resultats):
+def mettre_a_jour(path, matchs, resultats, resultats_par_id=None):
     """
     matchs : liste des matchs exportés pour l'appli (date / heure de Paris).
     resultats : {code championnat: DataFrame des matchs joués (Date, HomeTeam, AwayTeam, FTHG, FTAG)}.
+    resultats_par_id : {id du match: [buts dom, buts ext]} (coupes d'Europe).
     """
+    resultats_par_id = resultats_par_id or {}
     data = {"entrees": {}}
     if os.path.exists(path):
         with open(path, encoding="utf-8") as f:
@@ -47,6 +49,9 @@ def mettre_a_jour(path, matchs, resultats):
     aujourd_hui = maintenant.tz_localize(None).normalize()
     for e in entrees.values():
         if e.get("resultat") or pd.Timestamp(e["date"]) > aujourd_hui:
+            continue
+        if e["id"] in resultats_par_id:
+            e["resultat"] = resultats_par_id[e["id"]]
             continue
         h = resultats.get(e["championnat"])
         if h is None or h.empty:

@@ -13,6 +13,7 @@ import pandas as pd
 
 from data import LEAGUES
 from equipes import team_cards
+from coupes import coupes
 from historique import mettre_a_jour
 from probas import league_probas, load_all_fixtures, prepare_league
 
@@ -20,6 +21,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "public", "probabilites.json")
 OUT_EQUIPES = os.path.join(HERE, "public", "equipes.json")
 OUT_HISTO = os.path.join(HERE, "public", "historique.json")
+CACHE_COUPES = os.path.join(HERE, "public", "coupes_cache.json")
 
 PAYS = {"E": "Angleterre", "SC": "Écosse", "D": "Allemagne", "I": "Italie", "SP": "Espagne",
         "F": "France", "N": "Pays-Bas", "B": "Belgique", "P": "Portugal", "T": "Turquie", "G": "Grèce"}
@@ -104,6 +106,10 @@ def main():
             print(f"  {lg} : fiches équipes impossibles ({e})")
         print(f"  {lg} : {len(rows)} matchs à venir")
 
+    # coupes d'Europe (The Odds API, si une clé est configurée)
+    matchs_coupes, resultats_coupes = coupes(CACHE_COUPES, cartes, args.jours)
+    matchs += matchs_coupes
+
     matchs.sort(key=lambda m: (m["date"], m["heure"], m["championnat"]))
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
@@ -116,7 +122,7 @@ def main():
                    "equipes": cartes}, f, ensure_ascii=False, separators=(",", ":"))
     print(f"{len(cartes)} fiches équipes écrites dans {OUT_EQUIPES}")
 
-    mettre_a_jour(OUT_HISTO, matchs, resultats)
+    mettre_a_jour(OUT_HISTO, matchs, resultats, resultats_coupes)
 
 
 if __name__ == "__main__":
