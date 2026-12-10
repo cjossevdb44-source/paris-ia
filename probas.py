@@ -93,15 +93,21 @@ def load_all_fixtures():
     return _normalize(fx)
 
 
-def league_probas(league, seasons, fixtures, args):
+def prepare_league(league, seasons, args):
+    """Charge l'historique d'un championnat et entraîne le modèle (niveau + forme)."""
     hist = load_league(league, seasons, refresh=True).dropna(subset=["FTHG", "FTAG"])
     if args.xg_weight > 0:
         from xg import add_xg
         hist = add_xg(hist, league, seasons, refresh=True)
+    hist = add_form(hist, use_xg=args.xg_weight > 0)
+    model = DixonColes(xg_weight=args.xg_weight).fit(hist, pd.Timestamp.today().normalize())
+    return hist, model
+
+
+def league_probas(league, seasons, fixtures, args, prepared=None):
+    hist, model = prepared if prepared else prepare_league(league, seasons, args)
     use_xg = args.xg_weight > 0
-    hist = add_form(hist, use_xg=use_xg)
     today = pd.Timestamp.today().normalize()
-    model = DixonColes(xg_weight=args.xg_weight).fit(hist, today)
     avg_h, avg_a = hist.FTHG.mean(), hist.FTAG.mean()
 
     fx = fixtures[(fixtures.Div == league) & (fixtures.Date >= today)

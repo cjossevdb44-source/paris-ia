@@ -12,10 +12,14 @@ from datetime import datetime, timezone
 import pandas as pd
 
 from data import LEAGUES
-from probas import league_probas, load_all_fixtures
+from equipes import team_cards
+from historique import mettre_a_jour
+from probas import league_probas, load_all_fixtures, prepare_league
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "public", "probabilites.json")
+OUT_EQUIPES = os.path.join(HERE, "public", "equipes.json")
+OUT_HISTO = os.path.join(HERE, "public", "historique.json")
 
 PAYS = {"E": "Angleterre", "SC": "Écosse", "D": "Allemagne", "I": "Italie", "SP": "Espagne",
         "F": "France", "N": "Pays-Bas", "B": "Belgique", "P": "Portugal", "T": "Turquie", "G": "Grèce"}
@@ -50,16 +54,23 @@ def main():
     seasons = seasons_now(today)
     fixtures = load_all_fixtures()
     upcoming = fixtures[(fixtures.Date >= today) & (fixtures.Date <= today + pd.Timedelta(days=args.jours))]
-    leagues = [lg for lg in LEAGUES if lg in set(upcoming.Div)]
-    print(f"Saisons {seasons} | championnats avec des matchs à venir : {', '.join(leagues) or 'aucun'}")
+    avec_matchs = set(upcoming.Div)
+    print(f"Saisons {seasons} | championnats avec des matchs à venir : {', '.join(sorted(avec_matchs)) or 'aucun'}")
 
-    matchs = []
-    for lg in leagues:
+    matchs, cartes, resultats = [], {}, {}
+    for lg in LEAGUES:
         try:
-            rows = league_probas(lg, seasons, fixtures, args)
+            prepared = prepare_league(lg, seasons, args)
         except Exception as e:
             print(f"  {lg} : ignoré ({e})")
             continue
+        resultats[lg] = prepared[0]
+        try:
+            rows = league_probas(lg, seasons, fixtures, args, prepared) if lg in avec_matchs else []
+        except Exception as e:
+            print(f"  {lg} : probabilités impossibles ({e})")
+            rows = []
+        debut = len(matchs)
         code = "".join(c for c in lg if c.isalpha())
         for r in rows:
             jour, heure = heure_paris(r["date"], r["heure"])
@@ -81,7 +92,15 @@ def main():
                 "marche_1n2": [r3(v) for v in r["marche_1n2"]] if r["marche_1n2"] else None,
                 "modele_1n2": [r3(v) for v in r["modele_1n2"]] if r["modele_1n2"] else None,
             })
-        print(f"  {lg} : {len(rows)} matchs")
+        prochains = {}
+        for m in sorted(matchs[debut:], key=lambda m: (m["date"], m["heure"])):
+            prochains.setdefault(m["domicile"], m["id"])
+            prochains.setdefault(m["exterieur"], m["id"])
+        try:
+            cartes.update(team_cards(lg, prepared[0], prepared[1], seasons[1], prochains))
+        except Exception as e:
+            print(f"  {lg} : fiches équipes impossibles ({e})")
+        print(f"  {lg} : {len(rows)} matchs à venir")
 
     matchs.sort(key=lambda m: (m["date"], m["heure"], m["championnat"]))
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
@@ -89,6 +108,13 @@ def main():
         json.dump({"mise_a_jour": datetime.now(timezone.utc).isoformat(timespec="seconds"),
                    "poids_marche": args.poids_marche, "matchs": matchs}, f, ensure_ascii=False, indent=1)
     print(f"{len(matchs)} matchs écrits dans {OUT}")
+
+    with open(OUT_EQUIPES, "w", encoding="utf-8") as f:
+        json.dump({"mise_a_jour": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                   "equipes": cartes}, f, ensure_ascii=False, separators=(",", ":"))
+    print(f"{len(cartes)} fiches équipes écrites dans {OUT_EQUIPES}")
+
+    mettre_a_jour(OUT_HISTO, matchs, resultats)
 
 
 if __name__ == "__main__":
