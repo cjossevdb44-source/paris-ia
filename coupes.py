@@ -8,8 +8,9 @@ les probabilités viennent du marché seul (sans la marge), puis toute la grille
 déduite de la même façon que pour les championnats.
 
 Clé API : variable d'environnement ODDS_API_KEY (secret GitHub). Sans clé, les coupes sont ignorées.
-Pour économiser l'offre gratuite (500 crédits / mois), les coupes ne sont interrogées qu'une fois
-par jour ; les autres passages réutilisent le cache public/coupes_cache.json.
+Pour économiser l'offre gratuite (500 crédits / mois), les coupes ne sont interrogées que les jours
+de match (et le lendemain, pour les scores), une fois par jour ; sinon une fois par semaine pour
+découvrir les prochaines journées. Les autres passages réutilisent le cache public/coupes_cache.json.
 """
 import difflib
 import json
@@ -32,6 +33,7 @@ COUPES = {
 }
 RHO = -0.05            # correction des petits scores, valeur typique
 INTERVALLE_H = 20      # une interrogation de l'API par jour au maximum
+DECOUVERTE_J = 6       # sans match prévu, une interrogation par semaine pour découvrir le calendrier
 
 # noms The Odds API -> noms football-data.co.uk (pour relier aux fiches équipes)
 ALIAS = {
@@ -59,26 +61,55 @@ def _norm(t):
     return " ".join(w for w in t.split() if w not in MOTS_VIDES)
 
 
-def relier_equipe(nom, cartes):
-    """Cherche la fiche équipe (football-data) correspondant à un nom The Odds API."""
-    cle = _norm(nom)
+def relier_nom(nom, candidats):
+    """
+    Nom The Odds API -> nom football-data parmi `candidats` (liste de noms), ou None.
+    Si un même nom existe dans plusieurs championnats, renvoie None (ambigu).
+    """
     cible = ALIAS.get(" ".join(unicodedata.normalize("NFD", nom).encode("ascii", "ignore")
                                .decode().lower().replace("-", " ").split()), "absent")
     if cible is None:
         return None
-    noms = {}
-    for cid, c in cartes.items():
-        noms.setdefault(c["nom"], []).append(cid)
-    if cible != "absent" and cible in noms:
-        return noms[cible][0]
+    candidats = list(candidats)
+    if cible != "absent" and candidats.count(cible) == 1:
+        return cible
     par_norm = {}
-    for n, ids in noms.items():
-        par_norm.setdefault(_norm(n), []).extend(ids)
+    for n in candidats:
+        par_norm.setdefault(_norm(n), []).append(n)
+    cle = _norm(nom)
     if cle in par_norm and len(par_norm[cle]) == 1:
         return par_norm[cle][0]
     proche = difflib.get_close_matches(cle, list(par_norm), n=1, cutoff=0.85)
     if proche and len(par_norm[proche[0]]) == 1:
         return par_norm[proche[0]][0]
+    return None
+
+
+def relier_equipe(nom, cartes):
+    """Cherche la fiche équipe (football-data) correspondant à un nom The Odds API."""
+    par_nom = {}
+    for cid, c in cartes.items():
+        par_nom.setdefault(c["nom"], []).append(cid)
+    trouve = relier_nom(nom, [n for n, ids in par_nom.items() for _ in ids])
+    return par_nom[trouve][0] if trouve and len(par_nom[trouve]) == 1 else None
+
+
+def cotes_bookmaker(event, cle="winamax_fr"):
+    """Cotes d'un bookmaker pour un match : {"1", "N", "2", "+2.5", "-2.5"} (celles disponibles)."""
+    for b in event.get("bookmakers", []):
+        if b.get("key") != cle:
+            continue
+        cotes = {}
+        for mk in b.get("markets", []):
+            if mk["key"] == "h2h":
+                for x in mk["outcomes"]:
+                    code = "1" if x["name"] == event["home_team"] else "2" if x["name"] == event["away_team"] else "N"
+                    cotes[code] = x["price"]
+            elif mk["key"] == "totals":
+                for x in mk["outcomes"]:
+                    if x.get("point") == 2.5:
+                        cotes["+2.5" if x["name"] == "Over" else "-2.5"] = x["price"]
+        return cotes or None
     return None
 
 
@@ -140,6 +171,8 @@ def _match_coupe(code, nom_coupe, ev, cartes):
         "grille": [[round(float(v), 4) for v in ligne] for ligne in grid[:7, :7]],
         "source": f"marché seul ({src})",
         "marche_1n2": [r3(v) for v in t1n2], "modele_1n2": None,
+        "winamax": cotes_bookmaker(ev, "winamax_fr"),
+        "winamax_maj": datetime.now(timezone.utc).isoformat(timespec="minutes"),
     }
 
 
@@ -154,9 +187,15 @@ def coupes(cache_path, cartes, jours=7):
         with open(cache_path, encoding="utf-8") as f:
             cache = json.load(f)
     maintenant = datetime.now(timezone.utc)
-    frais = cache.get("maj") and maintenant - datetime.fromisoformat(cache["maj"]) < timedelta(hours=INTERVALLE_H)
+    age = maintenant - datetime.fromisoformat(cache["maj"]) if cache.get("maj") else None
+    aujourd_hui = pd.Timestamp.now(tz="Europe/Paris").date()
+    jours_match = {pd.Timestamp(m["date"]).date() for m in cache.get("matchs", [])}
+    jour_utile = aujourd_hui in jours_match or (aujourd_hui - timedelta(days=1)) in jours_match
+    a_interroger = (age is None                                          # premier passage
+                    or age > timedelta(days=DECOUVERTE_J)                # découverte hebdomadaire
+                    or (jour_utile and age > timedelta(hours=INTERVALLE_H)))
 
-    if cle and not frais:
+    if cle and a_interroger:
         matchs, resultats, restant = [], dict(cache.get("resultats", {})), None
         for code, (sport, nom) in COUPES.items():
             try:
@@ -184,7 +223,8 @@ def coupes(cache_path, cartes, jours=7):
     elif not cle:
         print("  Coupes d'Europe : pas de clé ODDS_API_KEY, ignorées")
     else:
-        print(f"  Coupes d'Europe : cache du {cache['maj']} réutilisé")
+        print(f"  Coupes d'Europe : cache du {cache['maj']} réutilisé "
+              "(relevé seulement les jours de match, le lendemain et une fois par semaine)")
 
     # on ne garde que les matchs pas encore commencés et dans l'horizon demandé
     limite = pd.Timestamp.now(tz="Europe/Paris") + pd.Timedelta(days=jours)

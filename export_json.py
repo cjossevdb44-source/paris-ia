@@ -15,6 +15,7 @@ from data import LEAGUES
 from equipes import team_cards
 from coupes import coupes
 from historique import mettre_a_jour
+from winamax import ajouter_cotes
 from probas import league_probas, load_all_fixtures, prepare_league
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -22,6 +23,7 @@ OUT = os.path.join(HERE, "public", "probabilites.json")
 OUT_EQUIPES = os.path.join(HERE, "public", "equipes.json")
 OUT_HISTO = os.path.join(HERE, "public", "historique.json")
 CACHE_COUPES = os.path.join(HERE, "public", "coupes_cache.json")
+CACHE_WINAMAX = os.path.join(HERE, "public", "winamax_cache.json")
 
 PAYS = {"E": "Angleterre", "SC": "Écosse", "D": "Allemagne", "I": "Italie", "SP": "Espagne",
         "F": "France", "N": "Pays-Bas", "B": "Belgique", "P": "Portugal", "T": "Turquie", "G": "Grèce"}
@@ -109,6 +111,9 @@ def main():
     # coupes d'Europe (The Odds API, si une clé est configurée)
     matchs_coupes, resultats_coupes = coupes(CACHE_COUPES, cartes, args.jours)
     matchs += matchs_coupes
+
+    # cotes Winamax des championnats suivis (Ligue 1, Premier League)
+    ajouter_cotes(CACHE_WINAMAX, matchs)
 
     matchs.sort(key=lambda m: (m["date"], m["heure"], m["championnat"]))
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
