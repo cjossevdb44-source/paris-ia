@@ -148,6 +148,15 @@ def _cotes_justes(event):
     return a, b, src
 
 
+def cotes_moyennes(event):
+    """Cote moyenne des bookmakers pour chaque issue (1, N, 2, +2.5, -2.5)."""
+    cumul = {}
+    for b in event.get("bookmakers", []):
+        for code, v in (cotes_bookmaker(event, b["key"]) or {}).items():
+            cumul.setdefault(code, []).append(v)
+    return {k: round(float(np.mean(v)), 2) for k, v in cumul.items()} or None
+
+
 def _match_coupe(code, nom_coupe, ev, cartes):
     t1n2, tover, src = _cotes_justes(ev)
     if t1n2 is None:
@@ -172,6 +181,7 @@ def _match_coupe(code, nom_coupe, ev, cartes):
         "source": f"marché seul ({src})",
         "marche_1n2": [r3(v) for v in t1n2], "modele_1n2": None,
         "winamax": cotes_bookmaker(ev, "winamax_fr"),
+        "cotes_moy": cotes_moyennes(ev),
         "winamax_maj": datetime.now(timezone.utc).isoformat(timespec="minutes"),
     }
 

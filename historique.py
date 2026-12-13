@@ -76,3 +76,4 @@ def mettre_a_jour(path, matchs, resultats, resultats_par_id=None):
                   f, ensure_ascii=False, separators=(",", ":"))
     regles = sum(1 for e in entrees.values() if e.get("resultat"))
     print(f"Historique : {len(entrees)} pronostics, dont {regles} avec résultat")
+    return entrees

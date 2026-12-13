@@ -15,6 +15,7 @@ from data import LEAGUES
 from equipes import team_cards
 from coupes import coupes
 from historique import mettre_a_jour
+from portefeuille import mettre_a_jour_portefeuilles
 from winamax import ajouter_cotes
 from probas import league_probas, load_all_fixtures, prepare_league
 
@@ -22,6 +23,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "public", "probabilites.json")
 OUT_EQUIPES = os.path.join(HERE, "public", "equipes.json")
 OUT_HISTO = os.path.join(HERE, "public", "historique.json")
+OUT_PORTEFEUILLE = os.path.join(HERE, "public", "portefeuille.json")
 CACHE_COUPES = os.path.join(HERE, "public", "coupes_cache.json")
 CACHE_WINAMAX = os.path.join(HERE, "public", "winamax_cache.json")
 
@@ -94,6 +96,7 @@ def main():
                 "buts_attendus": [round(float(r["xg_dom"]), 2), round(float(r["xg_ext"]), 2)],
                 # probabilité de chaque score : grille[buts domicile][buts extérieur], de 0 à 6 buts
                 "grille": [[round(float(v), 4) for v in ligne] for ligne in r["grille"]],
+                "cotes_moy": r.get("cotes_moy"),
                 "source": r["source"],
                 "marche_1n2": [r3(v) for v in r["marche_1n2"]] if r["marche_1n2"] else None,
                 "modele_1n2": [r3(v) for v in r["modele_1n2"]] if r["modele_1n2"] else None,
@@ -127,7 +130,8 @@ def main():
                    "equipes": cartes}, f, ensure_ascii=False, separators=(",", ":"))
     print(f"{len(cartes)} fiches équipes écrites dans {OUT_EQUIPES}")
 
-    mettre_a_jour(OUT_HISTO, matchs, resultats, resultats_coupes)
+    entrees = mettre_a_jour(OUT_HISTO, matchs, resultats, resultats_coupes)
+    mettre_a_jour_portefeuilles(OUT_PORTEFEUILLE, matchs, entrees)
 
 
 if __name__ == "__main__":

@@ -85,6 +85,16 @@ def _first_available(rows_odds):
     return None
 
 
+def _cotes_moy(c1n2, cou):
+    """Cotes moyennes des bookmakers {"1","N","2","+2.5","-2.5"} (celles disponibles), ou None."""
+    out = {}
+    if c1n2 is not None:
+        out.update(dict(zip(("1", "N", "2"), (round(float(v), 2) for v in c1n2[0]))))
+    if cou is not None:
+        out.update(dict(zip(("+2.5", "-2.5"), (round(float(v), 2) for v in cou[0]))))
+    return out or None
+
+
 def load_all_fixtures():
     path = os.path.join(DATA_DIR, "fixtures.csv")
     _download(FIXTURES_URL, path)
@@ -120,6 +130,8 @@ def league_probas(league, seasons, fixtures, args, prepared=None):
 
     o1n2 = [odds(fx, s) for s in ("PS", "Avg", "B365")]
     oou = [ou_odds(fx, s) for s in ("PS", "Avg", "B365")]
+    moy_1n2 = [odds(fx, s) for s in ("Avg", "B365")]     # cotes réellement jouables (avec marge)
+    moy_ou = [ou_odds(fx, s) for s in ("Avg", "B365")]
     rows = []
     for k, m in fx.iterrows():
         p = model.predict(m.HomeTeam, m.AwayTeam, min_matches=8, form_h=m.FormH, form_a=m.FormA)
@@ -148,6 +160,8 @@ def league_probas(league, seasons, fixtures, args, prepared=None):
                      "dom": m.HomeTeam, "ext": m.AwayTeam, "source": source,
                      "xg_dom": lam, "xg_ext": mu, **mk,
                      "grille": grid[:7, :7],
+                     "cotes_moy": _cotes_moy(_first_available([o[k:k + 1] for o in moy_1n2]),
+                                             _first_available([o[k:k + 1] for o in moy_ou])),
                      "modele_1n2": (model_mk["p1"], model_mk["pN"], model_mk["p2"]) if p else None,
                      "marche_1n2": tuple(mk_1n2) if mk_1n2 is not None else None})
     return rows
